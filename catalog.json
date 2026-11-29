@@ -440,8 +440,8 @@
         "mac": {
           "name": "OneAPI-latest.dmg",
           "kind": "dmg",
-          "sha256": "b23cfa83cf865d726e393c78d3e58b6b574529dd7e92009dca68fc61de29fc55",
-          "size": 8640856,
+          "sha256": "19a5506cc703791743a1c6d530e06024a2b12336b92598d63679255d3bd1e779",
+          "size": 8624879,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.0/OneAPI-latest.dmg",
             "hf": "https://huggingface.co/datasets/mojoz/oneapi-releases/resolve/main/v2.0.0/OneAPI-latest.dmg"
