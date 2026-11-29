@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-11-29T04:54:20+00:00",
+  "updated": "2026-11-29T12:33:10+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -36,28 +36,49 @@
     {
       "id": "pcguy",
       "name": "PCGuy",
-      "desc": "Windows 系统管家（Go+Wails）：清理/进程/内存/启动项，内嵌集团产品面板（saminstaller 一键安装）",
+      "desc": "跨平台系统管家（Go+Wails）：清理/进程/内存/启动项，内嵌集团产品面板（saminstaller 一键安装）；支持 Windows / macOS / Linux",
       "repo": "samaidev/pcguy",
       "visibility": "private",
       "build": "wei-runner",
       "platforms": [
-        "win"
+        "win",
+        "mac",
+        "linux"
       ],
-      "latest": "1.3.82",
+      "latest": "1.3.88",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.3.82.exe",
+          "name": "PCGuy-setup-1.3.88.exe",
           "kind": "installer",
-          "sha256": "d1223a7134dc9577d5710aba91c4778a5cf6be62f5380b40f8c4f85734a1becf",
-          "size": 21622550,
+          "sha256": "ea3c49e79d9dc79af96c3e763175e966379c94a52db4b1d686c5a276f6e6e4a4",
+          "size": 21629180,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.3.82/PCGuy-setup-1.3.82.exe",
-            "hf": "https://huggingface.co/datasets/tchbcb/pcguy-releases/resolve/main/v1.3.82/PCGuy-setup-1.3.82.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/pcguy-releases/repo?Revision=master&FilePath=v1.3.82/PCGuy-setup-1.3.82.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.3.88/PCGuy-setup-1.3.88.exe",
+            "hf": "https://huggingface.co/datasets/tchbcb/pcguy-releases/resolve/main/v1.3.88/PCGuy-setup-1.3.88.exe"
+          }
+        },
+        "mac": {
+          "name": "PCGuy-1.3.88-macos-amd64.dmg",
+          "kind": "dmg",
+          "sha256": "2340c0653cfe77a0d023c7ba85436dd0e55a4bff4843c1859b24c9248d2ead53",
+          "size": 9170323,
+          "url": {
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.3.88/PCGuy-1.3.88-macos-amd64.dmg",
+            "hf": "https://huggingface.co/datasets/tchbcb/pcguy-releases/resolve/main/v1.3.88/PCGuy-1.3.88-macos-amd64.dmg"
+          }
+        },
+        "linux": {
+          "name": "PCGuy-1.3.88-linux-amd64",
+          "kind": "portable",
+          "sha256": "0b1ecb90f95568d51f1283f407202d3b10ca941582400a3f7959613a1cd0944c",
+          "size": 22115600,
+          "url": {
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.3.88/PCGuy-1.3.88-linux-amd64",
+            "hf": "https://huggingface.co/datasets/tchbcb/pcguy-releases/resolve/main/v1.3.88/PCGuy-1.3.88-linux-amd64"
           }
         }
       },
-      "note": "私有仓走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/"
+      "note": "私有仓走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/；v1.3.88 起跨平台（win/mac/linux），镜像 v1.3.88/ 于 tchbcb/pcguy-releases"
     },
     {
       "id": "samoffice",
