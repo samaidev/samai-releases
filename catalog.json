@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-11-30T06:09:57+00:00",
+  "updated": "2026-11-30T14:24:55+08:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -93,27 +93,16 @@
       "latest": "0.8.26",
       "files": {
         "win": {
-          "name": "SamOffice-setup-0.7.19.exe",
+          "name": "SamOffice-setup-0.8.26.exe",
           "kind": "installer",
-          "sha256": "8c4e97f4444b88df46a92e2996bffd7e26ad3d4c6a268df17b9238f6fc4fbbb6",
-          "size": 20140875,
+          "sha256": "4e555be337c053a1ce380235f7263080318dbfe69131ae301b48c9e89fed9353",
+          "size": 19834036,
           "url": {
-            "github": "https://github.com/samaidev/samoffice/releases/download/v0.7.19/SamOffice-setup-0.7.19.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.7.19/SamOffice-setup-0.7.19.exe",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.7.19/SamOffice-setup-0.7.19.exe"
+            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.26/SamOffice-setup-0.8.26.exe",
+            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.26/SamOffice-setup-0.8.26.exe",
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.26&FilePath=v0.8.26/SamOffice-setup-0.8.26.exe"
           },
           "extras": [
-            {
-              "name": "SamOffice-desktop-windows-x64-0.7.19.zip",
-              "kind": "portable",
-              "sha256": "3dd818faff9d32d2df968205b09f1e18be36051159a2575add564904c71af8d8",
-              "size": 24412436,
-              "url": {
-                "github": "https://github.com/samaidev/samoffice/releases/download/v0.7.19/SamOffice-desktop-windows-x64-0.7.19.zip",
-                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.7.19/SamOffice-desktop-windows-x64-0.7.19.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.7.19/SamOffice-desktop-windows-x64-0.7.19.zip"
-              }
-            },
             {
               "name": "SamOffice-desktop-windows-x64-0.8.26.zip",
               "kind": "portable",
@@ -126,14 +115,25 @@
               }
             },
             {
-              "name": "SamOffice-setup-0.8.26.exe",
+              "name": "SamOffice-setup-0.7.19.exe",
               "kind": "installer",
-              "sha256": "4e555be337c053a1ce380235f7263080318dbfe69131ae301b48c9e89fed9353",
-              "size": 19834036,
+              "sha256": "8c4e97f4444b88df46a92e2996bffd7e26ad3d4c6a268df17b9238f6fc4fbbb6",
+              "size": 20140875,
               "url": {
-                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.26/SamOffice-setup-0.8.26.exe",
-                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.26/SamOffice-setup-0.8.26.exe",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.26&FilePath=v0.8.26/SamOffice-setup-0.8.26.exe"
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.7.19/SamOffice-setup-0.7.19.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.7.19/SamOffice-setup-0.7.19.exe",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.7.19/SamOffice-setup-0.7.19.exe"
+              }
+            },
+            {
+              "name": "SamOffice-desktop-windows-x64-0.7.19.zip",
+              "kind": "portable",
+              "sha256": "3dd818faff9d32d2df968205b09f1e18be36051159a2575add564904c71af8d8",
+              "size": 24412436,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.7.19/SamOffice-desktop-windows-x64-0.7.19.zip",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.7.19/SamOffice-desktop-windows-x64-0.7.19.zip",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.7.19/SamOffice-desktop-windows-x64-0.7.19.zip"
               }
             }
           ]
