@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-11-30T06:31:12+00:00",
+  "updated": "2026-11-30T09:11:08+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -422,7 +422,8 @@
       "build": "wei-runner",
       "platforms": [
         "win",
-        "mac"
+        "mac",
+        "linux"
       ],
       "latest": "2.0.4",
       "files": {
@@ -457,6 +458,18 @@
               }
             }
           ]
+        },
+        "linux": {
+          "name": "oneapi-linux-amd64",
+          "kind": "portable",
+          "size": 15278072,
+          "sha256": "6ffb18184e9293cca4f2bbedd9c0e9a61cad724a7565d240fd496aa7cc2350fb",
+          "url": {
+            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.0/oneapi-linux-amd64",
+            "site": "https://samai.cc/oneapi/downloads/oneapi-linux-amd64",
+            "hf": "https://huggingface.co/datasets/mojoz/oneapi-releases/resolve/main/v2.0.0/oneapi-linux-amd64",
+            "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/oneapi-releases/repo?Revision=master&FilePath=v2.0.0/oneapi-linux-amd64"
+          }
         }
       }
     },
