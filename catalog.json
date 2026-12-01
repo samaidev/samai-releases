@@ -79,7 +79,7 @@
           "url": {
             "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-setup-0.8.28.exe",
             "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-setup-0.8.28.exe",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-setup-0.8.28.exe"
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-setup-0.8.28.exe"
           },
           "extras": [
             {
@@ -90,7 +90,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-desktop-windows-x64-0.8.28.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-desktop-windows-x64-0.8.28.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-desktop-windows-x64-0.8.28.zip"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-desktop-windows-x64-0.8.28.zip"
               }
             },
             {
@@ -101,7 +101,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-setup-0.8.27.exe",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-setup-0.8.27.exe",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-setup-0.8.27.exe"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-setup-0.8.27.exe"
               }
             },
             {
@@ -112,7 +112,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-desktop-windows-x64-0.8.27.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-desktop-windows-x64-0.8.27.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-desktop-windows-x64-0.8.27.zip"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-desktop-windows-x64-0.8.27.zip"
               }
             },
             {
@@ -147,7 +147,7 @@
           "url": {
             "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-linux-x64-0.8.28.tar.gz",
             "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-linux-x64-0.8.28.tar.gz",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-linux-x64-0.8.28.tar.gz"
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-linux-x64-0.8.28.tar.gz"
           },
           "extras": [
             {
@@ -158,7 +158,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-linux-x64-0.8.27.tar.gz",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-linux-x64-0.8.27.tar.gz",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-linux-x64-0.8.27.tar.gz"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-linux-x64-0.8.27.tar.gz"
               }
             }
           ]
@@ -171,7 +171,7 @@
           "url": {
             "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-macos-arm64-0.8.28.dmg",
             "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-macos-arm64-0.8.28.dmg",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-macos-arm64-0.8.28.dmg"
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-macos-arm64-0.8.28.dmg"
           },
           "extras": [
             {
@@ -182,7 +182,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-macos-arm64-0.8.27.dmg",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-macos-arm64-0.8.27.dmg",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-macos-arm64-0.8.27.dmg"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-macos-arm64-0.8.27.dmg"
               }
             },
             {
@@ -193,7 +193,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-macos-arm64-0.8.27.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-macos-arm64-0.8.27.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-macos-arm64-0.8.27.zip"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-macos-arm64-0.8.27.zip"
               }
             },
             {
@@ -204,7 +204,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-macos-x64-0.8.27.dmg",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-macos-x64-0.8.27.dmg",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-macos-x64-0.8.27.dmg"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-macos-x64-0.8.27.dmg"
               }
             },
             {
@@ -215,7 +215,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.27/SamOffice-macos-x64-0.8.27.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.27/SamOffice-macos-x64-0.8.27.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.27&FilePath=v0.8.27/SamOffice-macos-x64-0.8.27.zip"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.27/SamOffice-macos-x64-0.8.27.zip"
               }
             },
             {
@@ -226,7 +226,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-macos-arm64-0.8.28.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-macos-arm64-0.8.28.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-macos-arm64-0.8.28.zip"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-macos-arm64-0.8.28.zip"
               }
             },
             {
@@ -237,7 +237,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-macos-x64-0.8.28.dmg",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-macos-x64-0.8.28.dmg",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-macos-x64-0.8.28.dmg"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-macos-x64-0.8.28.dmg"
               }
             },
             {
@@ -248,7 +248,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.28/SamOffice-macos-x64-0.8.28.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.28/SamOffice-macos-x64-0.8.28.zip",
-                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=v0.8.28&FilePath=v0.8.28/SamOffice-macos-x64-0.8.28.zip"
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.28/SamOffice-macos-x64-0.8.28.zip"
               }
             }
           ]
