@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-02T14:43:56+00:00",
+  "updated": "2026-12-02T15:26:01+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -783,14 +783,12 @@
       "latest": "2.0.4",
       "files": {
         "win": {
-          "name": "OneAPI-2.0.4-windows-amd64-setup.exe",
-          "kind": "installer",
+          "name": "oneapi-windows-amd64.exe",
+          "kind": "binary",
           "sha256": "89fd128eb88e035118d8838da8a5730b9359944eaa9d2f3a2a3d86e561c8237f",
           "size": 15784448,
           "url": {
-            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/OneAPI-2.0.4-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/oneapi-releases/resolve/main/v2.0.4/OneAPI-2.0.4-windows-amd64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/oneapi-releases/repo?Revision=master&FilePath=v2.0.4/OneAPI-2.0.4-windows-amd64-setup.exe"
+            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-windows-amd64.exe"
           }
         },
         "mac": {
