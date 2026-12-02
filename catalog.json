@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-02T02:15:34+00:00",
+  "updated": "2026-12-02T04:23:52Z",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -57,7 +57,13 @@
           }
         }
       },
-      "note": "私有仓走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/"
+      "note": "私有仓走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/",
+      "logo": "https://samai.cc/logos/pcguy.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- pcguy",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- pcguy",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
     },
     {
       "id": "samoffice",
@@ -408,7 +414,13 @@
           ]
         }
       },
-      "note": "M1 试点：第一个跑通公开仓三渠道全链路的产品"
+      "note": "M1 试点：第一个跑通公开仓三渠道全链路的产品",
+      "logo": "https://samai.cc/logos/samoffice.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samoffice",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samoffice",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
     },
     {
       "id": "openbox",
@@ -495,6 +507,12 @@
             "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/openbox-releases/repo?Revision=master&FilePath=v0.4.6/openbox-linux-amd64.tar.gz"
           }
         }
+      },
+      "logo": "https://samai.cc/logos/openbox.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- openbox",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- openbox",
+        "win": "irm https://samai.cc/install.ps1 | iex"
       }
     },
     {
@@ -520,6 +538,12 @@
             "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/samime-releases/repo?Revision=master&FilePath=v3.4.19/SamIME-windows-x64-setup.exe"
           }
         }
+      },
+      "logo": "https://samai.cc/logos/samime.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samime",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samime",
+        "win": "irm https://samai.cc/install.ps1 | iex"
       }
     },
     {
@@ -607,6 +631,12 @@
             }
           ]
         }
+      },
+      "logo": "https://samai.cc/logos/samcdp.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samcdp",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samcdp",
+        "win": "irm https://samai.cc/install.ps1 | iex"
       }
     },
     {
@@ -688,7 +718,13 @@
           ]
         }
       },
-      "note": "M2 试点：wei 自托管 runner 跑私密链路；存量构建在 D:\\samai_ci\\samvnc"
+      "note": "M2 试点：wei 自托管 runner 跑私密链路；存量构建在 D:\\samai_ci\\samvnc",
+      "logo": "https://samai.cc/logos/samvnc.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samvnc",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samvnc",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
     },
     {
       "id": "teambot",
@@ -716,14 +752,21 @@
         },
         "linux": {
           "name": "teambot",
-          "kind": "portable",
-          "sha256": "48591ed7fc8898bd7c5513ab14cb9cf82806fc3fbe6f49dcac27ff6dad590ecd",
-          "size": 0,
+          "kind": "script",
+          "sha256": "9b1d166624ca308c21f7e4c253de55e871a027add324958cfc45ab857d856a01",
+          "size": 1499,
           "url": {
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         }
-      }
+      },
+      "logo": "https://samai.cc/logos/teambot.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- teambot",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- teambot",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      },
+      "note": "linux: 站点 downloads/teambot 是自包含安装脚本（kind=script），install.sh 会直接执行它；桌面菜单由脚本自身处理。macOS 产物未产出，暂不支持。"
     },
     {
       "id": "oneapi",
@@ -783,6 +826,12 @@
             "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/oneapi-releases/repo?Revision=master&FilePath=v2.0.0/oneapi-linux-amd64"
           }
         }
+      },
+      "logo": "https://samai.cc/logos/oneapi.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- oneapi",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- oneapi",
+        "win": "irm https://samai.cc/install.ps1 | iex"
       }
     },
     {
@@ -825,8 +874,8 @@
         "mac": {
           "name": "zagent-darwin-amd64.tar.gz",
           "kind": "portable",
-          "sha256": "bb0d74f4c81c34c17002ab839c99cb649dc30a861e4f87f1788a57f53fb3a7f4",
-          "size": 0,
+          "sha256": "849fc0b1f1c9a941d1a8cb49eabd2c8c863bdf5ac48346f00aeba8fc1f37a4e8",
+          "size": 24703087,
           "url": {
             "site": "https://zagent.samai.cc/downloads/zagent-darwin-amd64.tar.gz"
           },
@@ -845,8 +894,8 @@
         "linux": {
           "name": "zagent-linux-amd64.tar.gz",
           "kind": "portable",
-          "sha256": "584cea5ea007eee8a5d438c9308f23938ff9720dbd7e575d54cfb9a462ff4736",
-          "size": 0,
+          "sha256": "5917573266ef129c561dd6d43b9aceab5bd9fb209393414464ec8c26faf35cfd",
+          "size": 24523523,
           "url": {
             "site": "https://zagent.samai.cc/downloads/zagent-linux-amd64.tar.gz"
           },
@@ -872,7 +921,13 @@
           }
         }
       },
-      "note": "延续 zagent_r 模式：私密源码 → wei 编译 → 公开仓存产物"
+      "note": "延续 zagent_r 模式：私密源码 → wei 编译 → 公开仓存产物",
+      "logo": "https://samai.cc/logos/zagent.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- zagent",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- zagent",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
     },
     {
       "id": "samcommand",
@@ -891,8 +946,8 @@
         "win": {
           "name": "samcommand-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "82aa82b06f8fa876328157f8db5eb84f5cc4cd5dadd1423821e72149a661991d",
-          "size": 0,
+          "sha256": "22f0e31b8b61648a08ffd4392c9301be9fc6cbc5e6488dfb7d321bf737560299",
+          "size": 8633856,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-windows-amd64.exe"
           }
@@ -900,8 +955,8 @@
         "mac": {
           "name": "samcommand-darwin-amd64",
           "kind": "portable",
-          "sha256": "14f3fbc46b60db5aa8eff70c542fccbc2923a8d1fd0452544a845907c9d58951",
-          "size": 0,
+          "sha256": "03ba07146c0b8203a0011ca1962fe52704c977a84f00bd4aa10a2153d7e52ede",
+          "size": 8476800,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-amd64"
           },
@@ -920,8 +975,8 @@
         "linux": {
           "name": "samcommand-linux-amd64",
           "kind": "portable",
-          "sha256": "980855caa5ca2679baed10669c6ed4eb1e2c519f9a60f7433e4ace53d75f217b",
-          "size": 0,
+          "sha256": "4031fc0a59f334ec42cfd03d75ba057a1ebbc054d01771408eb11f9914abc0e4",
+          "size": 8294562,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-linux-amd64"
           },
@@ -947,7 +1002,13 @@
           ]
         }
       },
-      "note": "发布镜像由 samai_ci wf3 同步至 samai.cc/samcommand/downloads（仓库私有，GH 资产匿名不可达）"
+      "note": "发布镜像由 samai_ci wf3 同步至 samai.cc/samcommand/downloads（仓库私有，GH 资产匿名不可达）",
+      "logo": "https://samai.cc/logos/samcommand.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samcommand",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samcommand",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
     },
     {
       "id": "samdocker",
@@ -971,7 +1032,13 @@
           }
         }
       },
-      "note": "APK 发布于 samdocker_r；site 渠道为 samai.cc 镜像"
+      "note": "APK 发布于 samdocker_r；site 渠道为 samai.cc 镜像",
+      "logo": "https://samai.cc/logos/samdocker.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samdocker",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samdocker",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
     },
     {
       "id": "samvideo",
@@ -1046,9 +1113,38 @@
             }
           ]
         }
+      },
+      "logo": "https://samai.cc/logos/samvideo.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samvideo",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samvideo",
+        "win": "irm https://samai.cc/install.ps1 | iex"
+      }
+    },
+    {
+      "id": "ide",
+      "name": "SamAI IDE",
+      "desc": "移动端 Web IDE（PhoneIDE）：编辑/运行/AI 补全",
+      "repo": "samaidev/ide_r",
+      "visibility": "private",
+      "build": "github-actions",
+      "platforms": [
+        "win",
+        "mac",
+        "linux"
+      ],
+      "latest": "",
+      "files": {},
+      "note": "ide_r 发布仓承接桌面产物；桌面端也可用官网一行安装：curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
+      "logo": "https://samai.cc/logos/ide.png",
+      "install": {
+        "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
+        "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
+        "win": "irm https://samai.cc/install.ps1 | iex"
       }
     }
   ],
   "note_ms_revision": "MS 直链统一使用 Revision=master（latest-only；catalog 每次发版重写，无需 tag 锁定）",
-  "note_catalog_v2": "v2: 补录 samvnc/teambot/zagent mac/linux 条目与 samcommand 产品；site 渠道 = samai.cc 站点镜像（wf 同步 latest-only）；ms 直链统一 Revision=master"
+  "note_catalog_v2": "v2: 补录 samvnc/teambot/zagent mac/linux 条目与 samcommand 产品；site 渠道 = samai.cc 站点镜像（wf 同步 latest-only）；ms 直链统一 Revision=master",
+  "note_catalog_v3": "v3: 站点直链产物按实际字节重算 sha256/size（此前 samcommand/teambot/zagent 条目哈希过期，路由安装必然校验失败）；每个产品补 logo 与 install 一行命令；补 ide。"
 }
