@@ -1125,7 +1125,7 @@
       "id": "ide",
       "name": "SamAI IDE",
       "desc": "移动端 Web IDE（PhoneIDE）：编辑/运行/AI 补全",
-      "repo": "samaidev/ide_r",
+      "repo": "samaidev/ide",
       "visibility": "private",
       "build": "github-actions",
       "platforms": [
@@ -1135,7 +1135,7 @@
       ],
       "latest": "",
       "files": {},
-      "note": "ide_r 发布仓承接桌面产物；桌面端也可用官网一行安装：curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
+      "note": "源码仓 samaidev/ide（PhoneIDE，Python Web IDE）；ide_r 发布仓待建（当前令牌无建仓权限），建好后把桌面产物回填 files 即可。桌面端现在可用官网一行安装：curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
       "logo": "https://samai.cc/logos/ide.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
