@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-02T15:26:01+00:00",
+  "updated": "2026-12-03T09:26:45+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -57,7 +57,7 @@
           }
         }
       },
-      "note": "私有仓走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/",
+      "note": "源码走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/",
       "logo": "https://samai.cc/logos/pcguy.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- pcguy",
@@ -414,7 +414,7 @@
           ]
         }
       },
-      "note": "M1 试点：第一个跑通公开仓三渠道全链路的产品",
+      "note": "M1 试点：第一个跑通三渠道全链路的产品",
       "logo": "https://samai.cc/logos/samoffice.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- samoffice",
@@ -518,7 +518,7 @@
     {
       "id": "samime",
       "name": "SamIME",
-      "desc": "GoIME 跨平台中文输入法（Go，私有仓）",
+      "desc": "GoIME 跨平台中文输入法（Go）",
       "repo": "samaidev/samime",
       "visibility": "private",
       "build": "wei-runner",
@@ -549,7 +549,7 @@
     {
       "id": "samcdp",
       "name": "SamCDP",
-      "desc": "数据平台产品（Java，公开仓）",
+      "desc": "数据平台产品（Java）",
       "repo": "samaidev/samcdp",
       "visibility": "public",
       "build": "github-actions",
@@ -642,7 +642,7 @@
     {
       "id": "samvnc",
       "name": "SamVNC",
-      "desc": "VNC+RDP 远程控制（Go，经 aitun.cc TCP 隧道；公开仓，wei 目录已有存量构建可迁移）",
+      "desc": "VNC+RDP 远程控制（Go，经 aitun.cc TCP 隧道；wei 目录已有存量构建可迁移）",
       "repo": "samaidev/samvnc",
       "visibility": "public",
       "build": "wei-runner",
@@ -729,7 +729,7 @@
     {
       "id": "teambot",
       "name": "TeamBot",
-      "desc": "团队协作 Bot（Python，PyPI 发布 teambot-ai，Cython 编译保护，私有仓）",
+      "desc": "团队协作 Bot（Python，PyPI 发布 teambot-ai，Cython 编译保护）",
       "repo": "samaidev/teambot",
       "visibility": "private",
       "build": "wei-runner",
@@ -771,7 +771,7 @@
     {
       "id": "oneapi",
       "name": "OneAPI",
-      "desc": "聚合 LLM API 网关（Go，私有仓，Render 部署 oneapi-gateway）",
+      "desc": "聚合 LLM API 网关（Go，Render 部署 oneapi-gateway）",
       "repo": "samaidev/oneapi",
       "visibility": "private",
       "build": "wei-runner",
@@ -785,20 +785,19 @@
         "win": {
           "name": "oneapi-windows-amd64.exe",
           "kind": "binary",
-          "sha256": "89fd128eb88e035118d8838da8a5730b9359944eaa9d2f3a2a3d86e561c8237f",
-          "size": 15784448,
+          "sha256": "b8cf68a882ba550ce11c9add76d7de8364f57dde3dc068aca7900523a4141006",
+          "size": 16009216,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-windows-amd64.exe"
           }
         },
         "mac": {
-          "name": "OneAPI-latest.dmg",
-          "kind": "dmg",
-          "sha256": "fed3a1c63af999a06575f3accf58d192dc9b8c554ddb9aa850f85b960464e602",
-          "size": 8744506,
+          "name": "oneapi-darwin-amd64",
+          "kind": "binary",
+          "sha256": "716fb5f2acdcc6145fb738beeb1ce96a16b8235b9f11fd7fdcd4b2124e802fd0",
+          "size": 15408040,
           "url": {
-            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.0/OneAPI-latest.dmg",
-            "hf": "https://huggingface.co/datasets/mojoz/oneapi-releases/resolve/main/v2.0.0/OneAPI-latest.dmg"
+            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-darwin-amd64"
           },
           "extras": [
             {
@@ -919,7 +918,7 @@
           }
         }
       },
-      "note": "延续 zagent_r 模式：私密源码 → wei 编译 → 公开仓存产物",
+      "note": "延续 zagent_r 模式：私密源码 → wei 编译 → 发布仓存产物",
       "logo": "https://samai.cc/logos/zagent.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- zagent",
@@ -1123,7 +1122,7 @@
       "id": "ide",
       "name": "SamAI IDE",
       "desc": "移动端 Web IDE（PhoneIDE）：编辑/运行/AI 补全",
-      "repo": "samaidev/ide",
+      "repo": "samaidev/ide_r",
       "visibility": "private",
       "build": "github-actions",
       "platforms": [
@@ -1133,7 +1132,7 @@
       ],
       "latest": "",
       "files": {},
-      "note": "源码仓 samaidev/ide（PhoneIDE，Python Web IDE）；ide_r 发布仓待建（当前令牌无建仓权限），建好后把桌面产物回填 files 即可。桌面端现在可用官网一行安装：curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
+      "note": "ide_r 发布仓承接桌面产物；桌面端也可用官网一行安装：curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
       "logo": "https://samai.cc/logos/ide.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
@@ -1143,6 +1142,5 @@
     }
   ],
   "note_ms_revision": "MS 直链统一使用 Revision=master（latest-only；catalog 每次发版重写，无需 tag 锁定）",
-  "note_catalog_v2": "v2: 补录 samvnc/teambot/zagent mac/linux 条目与 samcommand 产品；site 渠道 = samai.cc 站点镜像（wf 同步 latest-only）；ms 直链统一 Revision=master",
-  "note_catalog_v3": "v3: 站点直链产物按实际字节重算 sha256/size（此前 samcommand/teambot/zagent 条目哈希过期，路由安装必然校验失败）；每个产品补 logo 与 install 一行命令；补 ide。"
+  "note_catalog_v2": "v2: 补录 samvnc/teambot/zagent mac/linux 条目与 samcommand 产品；site 渠道 = samai.cc 站点镜像（wf 同步 latest-only）；ms 直链统一 Revision=master"
 }
