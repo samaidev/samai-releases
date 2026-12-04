@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-04T13:05:00+08:00",
+  "updated": "2026-12-04T13:12:00+08:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -449,17 +449,6 @@
           },
           "extras": [
             {
-              "name": "OpenBox-0.4.7-windows-amd64-setup.exe",
-              "kind": "installer",
-              "sha256": "4c58b23603eb30ddc9c12e8c987095cf1ac75823d76189a7b9bd4e93bc6d2d35",
-              "size": 16117399,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.7/OpenBox-0.4.7-windows-amd64-setup.exe",
-                "hf": "",
-                "ms": ""
-              }
-            },
-            {
               "name": "openbox-windows-amd64.zip",
               "kind": "portable",
               "sha256": "c739eec3d5459c3ecbad3c80f5063f925cc14146dbdfcfceacab5068cfa2a673",
@@ -483,17 +472,6 @@
             "ms": ""
           },
           "extras": [
-            {
-              "name": "OpenBox-0.4.7-macos.pkg",
-              "kind": "installer",
-              "sha256": "3b31ad327f43badfb7f91d753c97fd5ec13f3979ae258ca4953290cdc0dcb19a",
-              "size": 19077752,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.7/OpenBox-0.4.7-macos.pkg",
-                "hf": "",
-                "ms": ""
-              }
-            },
             {
               "name": "openbox-macos-amd64.tar.gz",
               "kind": "portable",
@@ -528,19 +506,7 @@
             "hf": "",
             "ms": ""
           },
-          "extras": [
-            {
-              "name": "openbox-linux-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "71e9cb370f1d3f2f290671f0da5317ad14c5cd5d34fbd46f2df00052476f28f4",
-              "size": 18591396,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.7/openbox-linux-amd64.tar.gz",
-                "hf": "",
-                "ms": ""
-              }
-            }
-          ]
+          "extras": []
         }
       },
       "logo": "https://samai.cc/logos/openbox.png",
