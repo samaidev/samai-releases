@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-05T14:55:15+00:00",
+  "updated": "2026-12-05T14:56:18+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -75,12 +75,12 @@
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.16-macos-arm64.zip",
+              "name": "PCGuy-1.4.17-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "afca4d7243b610b61c2d74dfb36a19d5a09f5b5fd8cd5f5b784c7010dca1cad6",
-              "size": 9200397,
+              "sha256": "1876dbec3c213701ed41f5ffe1426bbac693b1e7b699c99c325797a217dd9cc1",
+              "size": 9201378,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.16/PCGuy-1.4.16-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-1.4.17-macos-arm64.zip"
               }
             }
           ]
