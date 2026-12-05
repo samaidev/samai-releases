@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-05T02:26:12+00:00",
+  "updated": "2026-12-05T03:01:05+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -48,8 +48,8 @@
         "win": {
           "name": "PCGuy-setup-1.4.12.exe",
           "kind": "installer",
-          "sha256": "e5a282fc9307c69ee2d81c3a30a6710ebac19c5f7afac885118ea3415f682aae",
-          "size": 22756831,
+          "sha256": "d5886ac030896f0af69e11f704d9a944b634a175dd37e17d8a50b82f1198ef6c",
+          "size": 22756965,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.12/PCGuy-setup-1.4.12.exe"
           },
@@ -57,8 +57,8 @@
             {
               "name": "PCGuy-1.4.12-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "fe1d1d0bb406834de162801af43467d483e25f9084b3a91b379985e24af8d959",
-              "size": 18679294,
+              "sha256": "93deb92b0e818ab25a1c5db9ce020c1962bbf9534b38c8d6c05c59e6a5d8b020",
+              "size": 18679313,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.12/PCGuy-1.4.12-windows-amd64.zip"
               }
@@ -104,13 +104,14 @@
           ]
         },
         "linux": {
-          "name": "PCGuy-1.4.12-linux-amd64.tar.gz",
+          "name": "PCGuy-1.4.12-linux-amd64",
           "kind": "portable",
-          "sha256": "c3bc1c420f94844e37ee3d46f5ea9a1704abd055801305022d6ac28f52cdc76f",
-          "size": 10028757,
+          "sha256": "44a96b82b4ad4bb09dbb1aeca9341e1f51434c6207bcdb6e88a5a2df8218a117",
+          "size": 23329992,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.12/PCGuy-1.4.12-linux-amd64"
-          }
+          },
+          "extras": []
         }
       },
       "note": "源码走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/",
