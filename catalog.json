@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-05T05:31:31+00:00",
+  "updated": "2026-12-05T05:32:25+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -68,37 +68,19 @@
         "mac": {
           "name": "PCGuy-1.4.14-macos-amd64.zip",
           "kind": "portable",
-          "sha256": "fa22bcb8dfcfc0e00faf83507211758911a9691dd30f2bdf637573d99a67b565",
+          "sha256": "db661a228dff7b8d3ccf764a3a4b1cb869ac3fbb6bbef446db44a9e6046b65ae",
           "size": 9586053,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.14/PCGuy-1.4.14-macos-amd64.zip"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.12-macos-arm64.zip",
+              "name": "PCGuy-1.4.14-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "d9a7b82703b9feb5cd162c84ee7a525bcdd130db10b73a80c3d624d82824d2f7",
-              "size": 9196799,
+              "sha256": "87223a22c196efb3d4c9ab832b40486a448d980953d1f3de78ce18c528ad68d9",
+              "size": 9201410,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.12/PCGuy-1.4.12-macos-arm64.zip"
-              }
-            },
-            {
-              "name": "PCGuy-1.4.12-macos-amd64.dmg",
-              "kind": "installer",
-              "sha256": "209857b2ca9ef27538813570be10a66ce3f65b5f209d81f05ec239ffc247558f",
-              "size": 9982961,
-              "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.12/PCGuy-1.4.12-macos-amd64.dmg"
-              }
-            },
-            {
-              "name": "PCGuy-1.4.12-macos-arm64.dmg",
-              "kind": "installer",
-              "sha256": "76e828463eac6cd89c12120a70487066dbff15479c4030fbcdccd8495ae60680",
-              "size": 9459740,
-              "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.12/PCGuy-1.4.12-macos-arm64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.14/PCGuy-1.4.14-macos-arm64.zip"
               }
             }
           ]
