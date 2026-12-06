@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-05T14:56:18+00:00",
+  "updated": "2026-12-07T02:00:00+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -43,64 +43,24 @@
       "platforms": [
         "win"
       ],
-      "latest": "1.4.17",
+      "latest": "1.4.20",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.17.exe",
+          "name": "PCGuy-setup-1.4.20.exe",
           "kind": "installer",
-          "sha256": "f1755031d1cfa4bec89ad793fef8fda7cd2d65283dc7c29aa878820857355680",
-          "size": 22824505,
+          "sha256": "d79cddce4b0a204e75c157fa46f7588b135a7516602d66b82b599fdab3983ba1",
+          "size": 22799174,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-setup-1.4.17.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.20/PCGuy-setup-1.4.20.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.17-windows-amd64.zip",
+              "name": "PCGuy-1.4.20-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "3e19782deab8495361e0a6c711a9697d79e6875d1560efd4a176a00b82f0dca3",
-              "size": 18772373,
+              "sha256": "fd01af4f517eb307a2ee9890373771b4dd96c206684f58b68521f731a494ca38",
+              "size": 18743533,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-1.4.17-windows-amd64.zip"
-              }
-            }
-          ]
-        },
-        "mac": {
-          "name": "PCGuy-1.4.17-macos-amd64.zip",
-          "kind": "portable",
-          "sha256": "b7a0ff95bc992d7a84c77e7bf901d3689b2654afb3b63a76c08cdcd6ded561d8",
-          "size": 9586024,
-          "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-1.4.17-macos-amd64.zip"
-          },
-          "extras": [
-            {
-              "name": "PCGuy-1.4.17-macos-arm64.zip",
-              "kind": "portable",
-              "sha256": "1876dbec3c213701ed41f5ffe1426bbac693b1e7b699c99c325797a217dd9cc1",
-              "size": 9201378,
-              "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-1.4.17-macos-arm64.zip"
-              }
-            }
-          ]
-        },
-        "linux": {
-          "name": "PCGuy-1.4.17-linux-amd64",
-          "kind": "portable",
-          "sha256": "d437559c775c203bd576a7c7dcbd21139bd962e2ed5cd913278c4b67f04167b7",
-          "size": 23308592,
-          "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-1.4.17-linux-amd64"
-          },
-          "extras": [
-            {
-              "name": "PCGuy-1.4.17-linux-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "805d64f162aa36f10a028d50501b2440fae8acafa616bea4197f6d09659a3b5a",
-              "size": 10031065,
-              "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.17/PCGuy-1.4.17-linux-amd64.tar.gz"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.20/PCGuy-1.4.20-windows-amd64.zip"
               }
             }
           ]
@@ -786,25 +746,35 @@
         "win",
         "linux"
       ],
-      "latest": "1.56.175",
+      "latest": "1.56.208",
       "files": {
         "win": {
-          "name": "TeamBot-1.56.175-windows-amd64-setup.exe",
-          "kind": "installer",
-          "sha256": "ab5c89c11f79b682759f435c92c6b8b244e1e90fdbf328c39c0b5e80722994f3",
-          "size": 125574852,
+          "name": "teambot-windows-amd64.exe",
+          "kind": "portable",
+          "sha256": "94a7e0744dd24df2107e4b22a9a0d5f9a8928b7abd2a906e2aef8988c17d463b",
+          "size": 57739361,
           "url": {
-            "github": "https://github.com/samaidev/samai-releases/releases/download/v1.56.175/TeamBot-1.56.175-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/teambot-releases/resolve/main/v1.56.175/TeamBot-1.56.175-windows-amd64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/teambot-releases/repo?Revision=master&FilePath=v1.56.175/TeamBot-1.56.175-windows-amd64-setup.exe"
-          }
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.208/teambot-windows-amd64.exe",
+            "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
+          },
+          "extras": [
+            {
+              "name": "teambot-setup.exe",
+              "kind": "installer",
+              "size": 88185982,
+              "url": {
+                "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
+              }
+            }
+          ]
         },
         "linux": {
           "name": "teambot",
           "kind": "script",
-          "sha256": "9b1d166624ca308c21f7e4c253de55e871a027add324958cfc45ab857d856a01",
+          "sha256": "67de19df0e966540bc34ab66e3d7c95d666146b0245b8fb59e81ae1eb7d29b64",
           "size": 1499,
           "url": {
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.208/teambot",
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         }
@@ -815,7 +785,7 @@
         "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- teambot",
         "win": "irm https://samai.cc/install.ps1 | iex"
       },
-      "note": "linux: 站点 downloads/teambot 是自包含安装脚本（kind=script），install.sh 会直接执行它；桌面菜单由脚本自身处理。macOS 产物未产出，暂不支持。"
+      "note": "产物公开发布在 samaidev/teambot_r Releases；linux: 引导脚本（venv + wheel）；macOS 同脚本。"
     },
     {
       "id": "oneapi",
@@ -893,81 +863,79 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.133",
+      "latest": "0.32.155",
       "files": {
         "win": {
-          "name": "ZAgent-0.32.133-windows-amd64-setup.exe",
-          "kind": "installer",
-          "sha256": "36cdb35cab61e4a11179c345a9e6d88883f2fc9327c18b46eb3ac33127ebca19",
-          "size": 19814120,
+          "name": "zagent-windows-amd64.exe",
+          "kind": "portable",
+          "sha256": "dbc8f25a44d450c2ccbae347636c64e972405e3667d650013c65295ae750e218",
+          "size": 62779392,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.133/ZAgent-0.32.133-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/gasschina/zagent-releases/resolve/main/v0.32.133/ZAgent-0.32.133-windows-amd64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/zagent-releases/repo?Revision=master&FilePath=v0.32.133/ZAgent-0.32.133-windows-amd64-setup.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-windows-amd64.exe"
           },
           "extras": [
             {
-              "name": "zagent-windows-amd64.zip",
+              "name": "zagent-windows-arm64.exe",
               "kind": "portable",
-              "sha256": "a051a8d7d8613d8ed6f282d557b0786a95b7118cdf4e77cb82fb3967cf2288d2",
-              "size": 0,
+              "sha256": "ca93caa764904ff7e766c7a6a318005511948362e2c7a71b896cf5d77244d203",
+              "size": 60492800,
               "url": {
-                "site": "https://zagent.samai.cc/downloads/zagent-windows-amd64.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-windows-arm64.exe"
               }
             }
           ]
         },
         "mac": {
-          "name": "zagent-darwin-amd64.tar.gz",
+          "name": "zagent-darwin-amd64.app.zip",
           "kind": "portable",
-          "sha256": "849fc0b1f1c9a941d1a8cb49eabd2c8c863bdf5ac48346f00aeba8fc1f37a4e8",
-          "size": 24703087,
+          "sha256": "918995685da3595b35adf9848f40a4c7e7514c0250a384d2a13367fdd31c9df2",
+          "size": 24344071,
           "url": {
-            "site": "https://zagent.samai.cc/downloads/zagent-darwin-amd64.tar.gz"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-darwin-amd64.app.zip"
           },
           "extras": [
             {
-              "name": "zagent-darwin-arm64.tar.gz",
+              "name": "zagent-darwin-arm64.app.zip",
               "kind": "portable",
-              "sha256": "fcd84dedd352c02286413859529735d03665a3ecefd9029927eafe6299688f70",
-              "size": 0,
+              "sha256": "17da625cbee4329bd36a200501e6347529e301fd95cf73b13e5fdc8ffad2af4e",
+              "size": 24044583,
               "url": {
-                "site": "https://zagent.samai.cc/downloads/zagent-darwin-arm64.tar.gz"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-darwin-arm64.app.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "zagent-linux-amd64.tar.gz",
+          "name": "zagent-linux-amd64",
           "kind": "portable",
-          "sha256": "5917573266ef129c561dd6d43b9aceab5bd9fb209393414464ec8c26faf35cfd",
-          "size": 24523523,
+          "sha256": "adaafe994aed57fef65b582e27786d9c5a14fc7f678be0824f540ddc26a0557d",
+          "size": 61993122,
           "url": {
-            "site": "https://zagent.samai.cc/downloads/zagent-linux-amd64.tar.gz"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-linux-amd64"
           },
           "extras": [
             {
-              "name": "zagent-linux-arm64.tar.gz",
+              "name": "zagent-linux-arm64",
               "kind": "portable",
-              "sha256": "72be4b899eefb76eff7a76e626f7fcd78e37ad5472c01b530c6c55e472c600c3",
-              "size": 0,
+              "sha256": "909e08987436081b0929b5568dc4364c18d25140f2d087ce8e51cbf8ccb67e61",
+              "size": 60162210,
               "url": {
-                "site": "https://zagent.samai.cc/downloads/zagent-linux-arm64.tar.gz"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-linux-arm64"
               }
             }
           ]
         },
         "android": {
-          "name": "zagent-android-arm64-0.32.134.apk",
+          "name": "zagent-android-arm64-0.32.155.apk",
           "kind": "portable",
-          "sha256": "07cc605c78361e38e1b4419152cf9ecfbcaef53e6d044de4912e29373d94e08f",
-          "size": 287670608,
+          "sha256": "4a4935b64098e3b37dc84ffd7f01f4b10ea28ba8b3802fc698cee4159e59ef76",
+          "size": 291653452,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.134/zagent-android-arm64-0.32.134.apk"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-android-arm64-0.32.155.apk"
           }
         }
       },
-      "note": "延续 zagent_r 模式：私密源码 → wei 编译 → 发布仓存产物",
+      "note": "产物公开发布在 samaidev/zagent_r Releases（含 APK）；网站只保留安装器与安装脚本。",
       "logo": "https://samai.cc/logos/zagent.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- zagent",
@@ -1174,16 +1142,47 @@
       "name": "SamAI IDE",
       "desc": "移动端 Web IDE（PhoneIDE）：编辑/运行/AI 补全",
       "repo": "samaidev/ide_r",
-      "visibility": "private",
-      "build": "github-actions",
+      "visibility": "public",
+      "build": "wei-runner",
       "platforms": [
         "win",
         "mac",
         "linux"
       ],
-      "latest": "",
-      "files": {},
-      "note": "ide_r 发布仓承接桌面产物；桌面端也可用官网一行安装：curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
+      "latest": "1.2.61",
+      "files": {
+        "win": {
+          "name": "phoneide-windows-amd64.exe",
+          "kind": "portable",
+          "sha256": "48ecf24592e1354edf912f527dd7d4036d7ae53e30df539272a9b51fc20b8e22",
+          "size": 51407484,
+          "url": {
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.61/phoneide-windows-amd64.exe",
+            "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
+          }
+        },
+        "linux": {
+          "name": "phoneide-linux-amd64",
+          "kind": "script",
+          "sha256": "14b91dc8d1d5495dd4d028ce0f4763c9c33ac852985eabe1e1ea395dc976a48e",
+          "size": 1911,
+          "url": {
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.61/phoneide-linux-amd64",
+            "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
+          }
+        },
+        "mac": {
+          "name": "phoneide-darwin-arm64",
+          "kind": "script",
+          "sha256": "14b91dc8d1d5495dd4d028ce0f4763c9c33ac852985eabe1e1ea395dc976a48e",
+          "size": 1911,
+          "url": {
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.61/phoneide-darwin-arm64",
+            "site": "https://phoneide.samai.cc/downloads/phoneide-darwin-arm64"
+          }
+        }
+      },
+      "note": "PhoneIDE 公开发布仓 samaidev/ide_r（Releases 提供桌面产物）；pip install phoneide；在线试用 https://ide.aitun.cc",
       "logo": "https://samai.cc/logos/ide.png",
       "install": {
         "mac": "curl -fsSL https://samai.cc/install.sh | bash -s -- ide",
