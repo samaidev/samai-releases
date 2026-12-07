@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-07T02:00:00+00:00",
+  "updated": "2026-12-07T08:20:00+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -43,24 +43,24 @@
       "platforms": [
         "win"
       ],
-      "latest": "1.4.20",
+      "latest": "1.4.23",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.20.exe",
+          "name": "PCGuy-setup-1.4.23.exe",
           "kind": "installer",
-          "sha256": "d79cddce4b0a204e75c157fa46f7588b135a7516602d66b82b599fdab3983ba1",
-          "size": 22799174,
+          "sha256": "f87a336b001c2bc2e4d9898be8a105d16975af66644bc7feaac661724de7b06e",
+          "size": 22823299,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.20/PCGuy-setup-1.4.20.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.23/PCGuy-setup-1.4.23.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.20-windows-amd64.zip",
+              "name": "PCGuy-1.4.23-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "fd01af4f517eb307a2ee9890373771b4dd96c206684f58b68521f731a494ca38",
-              "size": 18743533,
+              "sha256": "77f5a10d895e1d151c3d739234459a55bffb8c0c04e1b0b400bf9100c6776a20",
+              "size": 18772046,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.20/PCGuy-1.4.20-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.23/PCGuy-1.4.23-windows-amd64.zip"
               }
             }
           ]
@@ -746,23 +746,25 @@
         "win",
         "linux"
       ],
-      "latest": "1.56.208",
+      "latest": "1.56.224",
       "files": {
         "win": {
           "name": "teambot-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "94a7e0744dd24df2107e4b22a9a0d5f9a8928b7abd2a906e2aef8988c17d463b",
-          "size": 57739361,
+          "sha256": "5d7a9a396c402bbb1d12d1cd440a5933970b14aea7db6a75032d44fefea82ee1",
+          "size": 57743564,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.208/teambot-windows-amd64.exe",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.224/teambot-windows-amd64.exe",
             "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "teambot-setup.exe",
               "kind": "installer",
-              "size": 88185982,
+              "sha256": "bd6ef347e3c58eb171914703df5079733abca2f38b46457198ae0e65a6994a3b",
+              "size": 88299566,
               "url": {
+                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.224/teambot-setup.exe",
                 "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
               }
             }
@@ -771,10 +773,10 @@
         "linux": {
           "name": "teambot",
           "kind": "script",
-          "sha256": "67de19df0e966540bc34ab66e3d7c95d666146b0245b8fb59e81ae1eb7d29b64",
+          "sha256": "9d0785ed112733265b3aaa3b8948e26c257fa76b4a2e35ca6609784c7450765f",
           "size": 1499,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.208/teambot",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.210/teambot",
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         }
