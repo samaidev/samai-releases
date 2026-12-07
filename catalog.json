@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-07T08:57:07+00:00",
+  "updated": "2026-12-07T09:54:21+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -746,25 +746,25 @@
         "win",
         "linux"
       ],
-      "latest": "1.56.225",
+      "latest": "1.56.226",
       "files": {
         "win": {
           "name": "teambot-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "068e78727c00fe750b7d0290143b593e7465762f1f5e24467784b5507430546d",
-          "size": 57741211,
+          "sha256": "ec3436cc56f2d2b86ddc19922a2474711e7861edd5cfbc56d150f30bced86e9a",
+          "size": 57744948,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.225/teambot-windows-amd64.exe",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.226/teambot-windows-amd64.exe",
             "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "teambot-setup.exe",
               "kind": "installer",
-              "sha256": "394f040ba524c29dae4e8a74d9cf6c5691cf7b94d2bae934fca8e527f7d1aa02",
-              "size": 88299635,
+              "sha256": "4543b43cfe0a1132b4c265273096786ec81a3dd5dcf14b9bb32e1bc8f90f73ac",
+              "size": 88301098,
               "url": {
-                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.225/teambot-setup.exe",
+                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.226/teambot-setup.exe",
                 "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
               }
             }
