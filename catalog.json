@@ -515,27 +515,16 @@
           ]
         },
         "win": {
-          "name": "OpenBox-0.4.12-windows-amd64-setup.exe",
+          "name": "OpenBox-0.4.13-windows-amd64-setup.exe",
           "kind": "installer",
-          "sha256": "5219f5c65a6b4218624d6d4769ab91eee518a76ec5607d988a1841bf79dda9bd",
-          "size": 16113021,
+          "sha256": "265b21ab4f4bd1baa9388b5e5dac462c7ee1643d8a66970ba8feb0f87605751e",
+          "size": 7121572,
           "url": {
-            "github": "https://github.com/samaidev/openbox/releases/download/v0.4.12/OpenBox-0.4.12-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.12/OpenBox-0.4.12-windows-amd64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/openbox-releases/repo?Revision=v0.4.12&FilePath=v0.4.12/OpenBox-0.4.12-windows-amd64-setup.exe"
+            "github": "https://github.com/samaidev/openbox/releases/download/v0.4.13/OpenBox-0.4.13-windows-amd64-setup.exe",
+            "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.13/OpenBox-0.4.13-windows-amd64-setup.exe",
+            "ms": ""
           },
           "extras": [
-            {
-              "name": "openbox-windows-amd64.zip",
-              "kind": "portable",
-              "sha256": "73aa932169bb45717fd72aa0087ad4c54592e58cd71c11bdcd522dc9e5e00449",
-              "size": 18493576,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.12/openbox-windows-amd64.zip",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.12/openbox-windows-amd64.zip",
-                "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/openbox-releases/repo?Revision=v0.4.12&FilePath=v0.4.12/openbox-windows-amd64.zip"
-              }
-            },
             {
               "name": "OpenBox-0.4.13-windows-amd64-setup.exe",
               "kind": "installer",
