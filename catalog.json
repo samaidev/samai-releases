@@ -1155,7 +1155,7 @@
           "url": {
             "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-windows-amd64.exe",
             "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-windows-amd64.exe",
-            "ms": ""
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvideo-releases/repo?Revision=v0.2.0&FilePath=v0.2.0/samvideo-windows-amd64.exe"
           }
         },
         "linux": {
@@ -1166,7 +1166,7 @@
           "url": {
             "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-linux-amd64",
             "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-linux-amd64",
-            "ms": ""
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvideo-releases/repo?Revision=v0.2.0&FilePath=v0.2.0/samvideo-linux-amd64"
           }
         },
         "mac": {
@@ -1177,7 +1177,7 @@
           "url": {
             "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-arm64-cgo",
             "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-arm64-cgo",
-            "ms": ""
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvideo-releases/repo?Revision=v0.2.0&FilePath=v0.2.0/samvideo-darwin-arm64-cgo"
           },
           "extras": [
             {
@@ -1188,7 +1188,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-arm64",
                 "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-arm64",
-                "ms": ""
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvideo-releases/repo?Revision=v0.2.0&FilePath=v0.2.0/samvideo-darwin-arm64"
               }
             },
             {
@@ -1199,7 +1199,7 @@
               "url": {
                 "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-amd64",
                 "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-amd64",
-                "ms": ""
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvideo-releases/repo?Revision=v0.2.0&FilePath=v0.2.0/samvideo-darwin-amd64"
               }
             }
           ]
