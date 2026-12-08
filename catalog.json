@@ -643,7 +643,7 @@
           "size": 10602903,
           "url": {
             "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-android.apk",
-            "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/samcdp-android.apk",
+            "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-android.apk",
             "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-android.apk"
           }
         },
@@ -654,7 +654,7 @@
           "size": 17222816,
           "url": {
             "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-darwin-amd64",
-            "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/samcdp-darwin-amd64",
+            "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-darwin-amd64",
             "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-darwin-amd64"
           },
           "extras": [
@@ -665,7 +665,7 @@
               "size": 16342242,
               "url": {
                 "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-darwin-arm64",
-                "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/samcdp-darwin-arm64",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-darwin-arm64",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-darwin-arm64"
               }
             }
@@ -678,7 +678,7 @@
           "size": 18792600,
           "url": {
             "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-linux-amd64",
-            "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/samcdp-linux-amd64",
+            "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-linux-amd64",
             "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-linux-amd64"
           }
         },
@@ -689,7 +689,7 @@
           "size": 10746013,
           "url": {
             "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe",
+            "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe",
             "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe"
           },
           "extras": [
@@ -700,7 +700,7 @@
               "size": 23134208,
               "url": {
                 "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-windows-amd64.exe",
-                "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-windows-amd64.exe"
               }
             },
@@ -1154,7 +1154,7 @@
           "size": 5190741,
           "url": {
             "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-windows-amd64.zip",
-            "hf": "https://huggingface.co/datasets/gasschina/samvideo-releases/resolve/main/v0.1.1/samvideo-windows-amd64.zip",
+            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-windows-amd64.zip",
             "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-windows-amd64.zip"
           },
           "extras": []
@@ -1166,7 +1166,7 @@
           "size": 4766334,
           "url": {
             "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-linux-amd64.tar.gz",
-            "hf": "https://huggingface.co/datasets/gasschina/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-amd64.tar.gz",
+            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-amd64.tar.gz",
             "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-linux-amd64.tar.gz"
           },
           "extras": [
@@ -1177,7 +1177,7 @@
               "size": 4352915,
               "url": {
                 "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-linux-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/gasschina/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-arm64.tar.gz",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-arm64.tar.gz",
                 "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-linux-arm64.tar.gz"
               }
             }
@@ -1190,7 +1190,7 @@
           "size": 4827372,
           "url": {
             "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-darwin-amd64.tar.gz",
-            "hf": "https://huggingface.co/datasets/gasschina/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-amd64.tar.gz",
+            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-amd64.tar.gz",
             "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-darwin-amd64.tar.gz"
           },
           "extras": [
@@ -1201,7 +1201,7 @@
               "size": 4499305,
               "url": {
                 "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-darwin-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/gasschina/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-arm64.tar.gz",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-arm64.tar.gz",
                 "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-darwin-arm64.tar.gz"
               }
             }
