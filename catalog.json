@@ -1148,28 +1148,15 @@
       "latest": "0.2.0",
       "files": {
         "win": {
-          "name": "samvideo-windows-amd64.zip",
+          "name": "samvideo-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "fcb7654486e49e55fd585d17c8cde10ecb872c0fc383072323096f3f259660b1",
-          "size": 5190741,
+          "sha256": "8f27abd360f4ad4f00b1c0154eb7b457352b684b5c1058970dca3afa3ae12c88",
+          "size": 16885760,
           "url": {
-            "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-windows-amd64.zip",
-            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-windows-amd64.zip",
-            "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-windows-amd64.zip"
-          },
-          "extras": [
-            {
-              "name": "samvideo-windows-amd64.exe",
-              "kind": "portable",
-              "sha256": "8f27abd360f4ad4f00b1c0154eb7b457352b684b5c1058970dca3afa3ae12c88",
-              "size": 16885760,
-              "url": {
-                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-windows-amd64.exe",
-                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-windows-amd64.exe",
-                "ms": ""
-              }
-            }
-          ]
+            "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-windows-amd64.exe",
+            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-windows-amd64.exe",
+            "ms": ""
+          }
         },
         "linux": {
           "name": "samvideo-linux-amd64.tar.gz",
