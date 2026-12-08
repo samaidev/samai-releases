@@ -1194,7 +1194,7 @@
     },
     {
       "id": "ide",
-      "name": "SamAI IDE",
+      "name": "samIDE",
       "desc": "移动端 Web IDE（PhoneIDE）：编辑/运行/AI 补全",
       "repo": "samaidev/ide_r",
       "visibility": "public",
