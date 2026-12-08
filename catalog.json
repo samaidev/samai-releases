@@ -19,11 +19,11 @@
       "mirror": "https://hf-mirror.com",
       "accounts": [
         "tchbcb",
-        "gasschina",
+        "mojoz",
         "mojoz"
       ],
       "catalog_repo": "tchbcb/samai-releases",
-      "note": "3 个 HF 真实账号（tchbcb/gasschina/mojoz；资产库中 tchbcn 标签实际对应 HF 用户 tchbcb）；产品按 sha256(id)%3 分摊；国内下载自动走 hf-mirror 域名"
+      "note": "HF 真实账号 tchbcb / mojoz；产品按 sha256(id)%3 分摊，原 gasschina 槽位 2026-12-08 起统一并入 mojoz（写入 403 弃用）；国内下载自动走 hf-mirror 域名"
     },
     "github": {
       "endpoint": "https://github.com",
