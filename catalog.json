@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-08T12:28:46+00:00",
+  "updated": "2026-12-08T12:44:32+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1202,35 +1202,35 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.61",
+      "latest": "1.2.62",
       "files": {
         "win": {
-          "name": "phoneide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "48ecf24592e1354edf912f527dd7d4036d7ae53e30df539272a9b51fc20b8e22",
-          "size": 51407484,
+          "name": "phoneide-windows-amd64.exe",
+          "sha256": "e1d86dfc1c309cee797f599286ea756d644fd3b758650e10aab44020c621e451",
+          "size": 51406080,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.61/phoneide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.62/phoneide-windows-amd64.exe",
             "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
           }
         },
         "linux": {
-          "name": "phoneide-linux-amd64",
           "kind": "script",
-          "sha256": "14b91dc8d1d5495dd4d028ce0f4763c9c33ac852985eabe1e1ea395dc976a48e",
-          "size": 1911,
+          "name": "phoneide-linux-amd64",
+          "sha256": "76780565f2998d1df3c66994ec350ac7672a2d726afc464e6fdb664d0fa05849",
+          "size": 2550,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.61/phoneide-linux-amd64",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.62/phoneide-linux-amd64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
           }
         },
         "mac": {
-          "name": "phoneide-darwin-arm64",
           "kind": "script",
-          "sha256": "14b91dc8d1d5495dd4d028ce0f4763c9c33ac852985eabe1e1ea395dc976a48e",
-          "size": 1911,
+          "name": "phoneide-darwin-arm64",
+          "sha256": "76780565f2998d1df3c66994ec350ac7672a2d726afc464e6fdb664d0fa05849",
+          "size": 2550,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.61/phoneide-darwin-arm64",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.62/phoneide-darwin-arm64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-darwin-arm64"
           }
         }
