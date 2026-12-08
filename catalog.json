@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-08T07:59:01+00:00",
+  "updated": "2026-12-08T08:59:59+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -492,126 +492,59 @@
         "mac",
         "linux"
       ],
-      "latest": "0.4.14",
+      "latest": "0.4.16",
       "released_at": "2026-11-18",
       "files": {
         "mac": {
-          "name": "OpenBox-0.4.14-macos.pkg",
+          "name": "OpenBox-0.4.16-macos.pkg",
           "kind": "installer",
-          "sha256": "509fd3f122ea6e663f985c01b4b28ed82a0e2cda8c4239380656f9595fc7f694",
-          "size": 19082077,
+          "sha256": "e544dc43731e22fdc2300fd0a791eca66601d24f2ba296540eaa629c446574ad",
+          "size": 19082079,
           "url": {
-            "github": "https://github.com/samaidev/openbox/releases/download/untagged-01721017c1654dd6f11a/OpenBox-0.4.14-macos.pkg"
+            "github": "https://github.com/samaidev/openbox/releases/download/v0.4.16/OpenBox-0.4.16-macos.pkg",
+            "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.16/OpenBox-0.4.16-macos.pkg"
           },
           "extras": [
             {
               "name": "openbox-macos-amd64.tar.gz",
               "kind": "portable",
-              "sha256": "fa97e500cce48ff6ed6a70e36b2872e698a9d5b933d429fe932ad3fbf3ec3938",
-              "size": 19851997,
+              "sha256": "666769de112890bee4acdbca7c326144732b9099babdcf993efa92a5d73a0eaf",
+              "size": 19858838,
               "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.12/openbox-macos-amd64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.12/openbox-macos-amd64.tar.gz",
-                "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/openbox-releases/repo?Revision=v0.4.12&FilePath=v0.4.12/openbox-macos-amd64.tar.gz"
+                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.16/openbox-macos-amd64.tar.gz",
+                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.16/openbox-macos-amd64.tar.gz"
               }
             },
             {
               "name": "openbox-macos-arm64.tar.gz",
               "kind": "portable",
-              "sha256": "d0d28437b09cfe1713928bc38f29ea18b7bcbbf7cec04b51c51c51eeda42ff0d",
-              "size": 18883015,
+              "sha256": "71d3e805624b64f5056428c7a0c2c044a0439b635b9ca6847447c87d440d6a35",
+              "size": 18885793,
               "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.12/openbox-macos-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.12/openbox-macos-arm64.tar.gz",
-                "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/openbox-releases/repo?Revision=v0.4.12&FilePath=v0.4.12/openbox-macos-arm64.tar.gz"
-              }
-            },
-            {
-              "name": "OpenBox-0.4.13-macos.pkg",
-              "kind": "installer",
-              "sha256": "7c4f64ecefb807f208268396bfb395d5b1dc83f06defbbe463723294e933fa01",
-              "size": 19082062,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.13/OpenBox-0.4.13-macos.pkg",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.13/OpenBox-0.4.13-macos.pkg",
-                "ms": ""
-              }
-            },
-            {
-              "name": "openbox-macos-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "c30861431f9c523d614a476a341e9f0cc69798086ef59e8d7c96b33abeff3f0b",
-              "size": 19858885,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.13/openbox-macos-amd64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.13/openbox-macos-amd64.tar.gz",
-                "ms": ""
-              }
-            },
-            {
-              "name": "openbox-macos-arm64.tar.gz",
-              "kind": "portable",
-              "sha256": "076a8152ec88dc30b5b6b9e2266e7f97150ac3aa222b70484645fd6e32790f91",
-              "size": 18885784,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.13/openbox-macos-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.13/openbox-macos-arm64.tar.gz",
-                "ms": ""
-              }
-            },
-            {
-              "name": "OpenBox-0.4.14-macos.pkg",
-              "kind": "installer",
-              "sha256": "77a86bae83011e26fdc9dd3861e201c3d1acafe9f33e364cc51f3a98ad3a797c",
-              "size": 19082077,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.14/OpenBox-0.4.14-macos.pkg",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.14/OpenBox-0.4.14-macos.pkg",
-                "ms": ""
-              }
-            },
-            {
-              "name": "openbox-macos-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "9d3c1cf4ac9dcd249227fd983f5c6b8a3ff47f5406e7f303342e61681948c587",
-              "size": 19858888,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.14/openbox-macos-amd64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.14/openbox-macos-amd64.tar.gz",
-                "ms": ""
-              }
-            },
-            {
-              "name": "openbox-macos-arm64.tar.gz",
-              "kind": "portable",
-              "sha256": "ea60e1ff4d07015e960cbfca238b2fd54677157de892e53738350982b83c3d14",
-              "size": 18885783,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.14/openbox-macos-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.14/openbox-macos-arm64.tar.gz",
-                "ms": ""
+                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.16/openbox-macos-arm64.tar.gz",
+                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.16/openbox-macos-arm64.tar.gz"
               }
             }
           ]
         },
         "win": {
-          "name": "OpenBox-0.4.14-windows-amd64-setup.exe",
+          "name": "OpenBox-0.4.16-windows-amd64-setup.exe",
           "kind": "installer",
-          "sha256": "a7c944e4410eb148559b2e144d0b279c01df4aae2384db246c544298b8118f6b",
-          "size": 7123742,
+          "sha256": "1d4b09c0fef582e3e09ab8e1b40fcdcad920dc36dc8fea8d86f289774fe81440",
+          "size": 31387036,
           "url": {
-            "github": "https://github.com/samaidev/openbox/releases/download/untagged-01721017c1654dd6f11a/OpenBox-0.4.14-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.14/OpenBox-0.4.14-windows-amd64-setup.exe"
+            "github": "https://github.com/samaidev/openbox/releases/download/v0.4.16/OpenBox-0.4.16-windows-amd64-setup.exe",
+            "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.16/OpenBox-0.4.16-windows-amd64-setup.exe"
           },
           "extras": [
             {
               "name": "openbox-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "59f866b48cb276fd7b36303526712fa796388a1b178f673285a2a80c08214fad",
-              "size": 5847565,
+              "sha256": "d249c1451d72a7c231c287444a91c1ba58d2aaa2d77df691e2545f93e3e9c74e",
+              "size": 41548441,
               "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/untagged-01721017c1654dd6f11a/openbox-windows-amd64.zip",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.14/openbox-windows-amd64.zip"
+                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.16/openbox-windows-amd64.zip",
+                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.16/openbox-windows-amd64.zip"
               }
             }
           ]
@@ -619,35 +552,12 @@
         "linux": {
           "name": "openbox-linux-amd64.tar.gz",
           "kind": "portable",
-          "sha256": "ed4b1e8edfa6e9fb14b3d7dc867f001a16328b74b907a1968375478f46204969",
-          "size": 18596522,
+          "sha256": "d64b417c7243110f0641d33e69e1ebf3b969790ada347ca725e5da5ca0e0efc9",
+          "size": 18596536,
           "url": {
-            "github": "https://github.com/samaidev/openbox/releases/download/untagged-01721017c1654dd6f11a/openbox-linux-amd64.tar.gz"
-          },
-          "extras": [
-            {
-              "name": "openbox-linux-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "29d0ef79fa2ef479d65967612066b86f1e85def4e1ef22486b754a2fd6ab5dac",
-              "size": 18596549,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.13/openbox-linux-amd64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.13/openbox-linux-amd64.tar.gz",
-                "ms": ""
-              }
-            },
-            {
-              "name": "openbox-linux-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "9153e488229a62bc3f6d72c02f491f3ae82cb09d9fdaf4928d6e82971aaa1958",
-              "size": 18596530,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.14/openbox-linux-amd64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.14/openbox-linux-amd64.tar.gz",
-                "ms": ""
-              }
-            }
-          ]
+            "github": "https://github.com/samaidev/openbox/releases/download/v0.4.16/openbox-linux-amd64.tar.gz",
+            "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.16/openbox-linux-amd64.tar.gz"
+          }
         }
       },
       "logo": "https://samai.cc/logos/openbox.png",
@@ -972,39 +882,28 @@
           "sha256": "b8cf68a882ba550ce11c9add76d7de8364f57dde3dc068aca7900523a4141006",
           "size": 16009216,
           "url": {
-            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-windows-amd64.exe"
+            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-windows-amd64.exe",
+            "site": "https://samai.cc/oneapi/downloads/oneapi-windows-amd64.exe"
           }
         },
         "mac": {
           "name": "oneapi-darwin-amd64",
           "kind": "binary",
-          "sha256": "716fb5f2acdcc6145fb738beeb1ce96a16b8235b9f11fd7fdcd4b2124e802fd0",
-          "size": 15408040,
+          "sha256": "88d168b93f15aa540b0b7042565248750f2ad11c6aab7baea4773b7ce3c93ad5",
+          "size": 15465952,
           "url": {
-            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-darwin-amd64"
-          },
-          "extras": [
-            {
-              "name": "oneapi-darwin-amd64",
-              "kind": "portable",
-              "sha256": "74ff944b86d920492d88aec4fafabf8c47d4da6670b32cd43cf8b1855cabf904",
-              "size": 15202472,
-              "url": {
-                "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.0/oneapi-darwin-amd64"
-              }
-            }
-          ]
+            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-darwin-amd64",
+            "site": "https://samai.cc/oneapi/downloads/oneapi-darwin-amd64"
+          }
         },
         "linux": {
           "name": "oneapi-linux-amd64",
           "kind": "portable",
-          "size": 15278072,
-          "sha256": "9751e5dc8cfce7292b026a9e1b43d3c1aa8ca134b08e37b1cfba1745d184ba3a",
+          "sha256": "2a8e638ced57b5d507c9bb3ea1403a27163fd020b861356d5fc0f52d5a668201",
+          "size": 15298722,
           "url": {
-            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.0/oneapi-linux-amd64",
-            "site": "https://samai.cc/oneapi/downloads/oneapi-linux-amd64",
-            "hf": "https://huggingface.co/datasets/mojoz/oneapi-releases/resolve/main/v2.0.0/oneapi-linux-amd64",
-            "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/oneapi-releases/repo?Revision=master&FilePath=v2.0.0/oneapi-linux-amd64"
+            "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-linux-amd64",
+            "site": "https://samai.cc/oneapi/downloads/oneapi-linux-amd64"
           }
         }
       },
