@@ -1159,73 +1159,27 @@
           }
         },
         "linux": {
-          "name": "samvideo-linux-amd64.tar.gz",
+          "name": "samvideo-linux-amd64",
           "kind": "portable",
-          "sha256": "2ea403d103f5e948a868691240a3b30d15207e5abdea352223b8992677690192",
-          "size": 4766334,
+          "sha256": "29bc32f700a23ec5691bf795d0ea30523e304dbfe1250ea40c8feacc928000c6",
+          "size": 15616800,
           "url": {
-            "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-linux-amd64.tar.gz",
-            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-amd64.tar.gz",
-            "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-linux-amd64.tar.gz"
-          },
-          "extras": [
-            {
-              "name": "samvideo-linux-arm64.tar.gz",
-              "kind": "portable",
-              "sha256": "9af9a7e433fc7b35f50e845361589d4986ca3dd8485efb9d9e8d5bd09089fdfd",
-              "size": 4352915,
-              "url": {
-                "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-linux-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-arm64.tar.gz",
-                "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-linux-arm64.tar.gz"
-              }
-            },
-            {
-              "name": "samvideo-linux-amd64",
-              "kind": "portable",
-              "sha256": "29bc32f700a23ec5691bf795d0ea30523e304dbfe1250ea40c8feacc928000c6",
-              "size": 15616800,
-              "url": {
-                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-linux-amd64",
-                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-linux-amd64",
-                "ms": ""
-              }
-            }
-          ]
+            "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-linux-amd64",
+            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-linux-amd64",
+            "ms": ""
+          }
         },
         "mac": {
-          "name": "samvideo-darwin-amd64.tar.gz",
+          "name": "samvideo-darwin-arm64-cgo",
           "kind": "portable",
-          "sha256": "4329b3e91cc20a086aadc0ad8f88ab692f91f46ff87686ea7839108d79a4bdb9",
-          "size": 4827372,
+          "sha256": "67600cb8dc2211dadf2cc4cfd766a9b962db1788c4a2b93c501b74c3a848d743",
+          "size": 15298978,
           "url": {
-            "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-darwin-amd64.tar.gz",
-            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-amd64.tar.gz",
-            "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-darwin-amd64.tar.gz"
+            "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-arm64-cgo",
+            "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-arm64-cgo",
+            "ms": ""
           },
           "extras": [
-            {
-              "name": "samvideo-darwin-arm64.tar.gz",
-              "kind": "portable",
-              "sha256": "8d8653722722c3c9e08f7df860fd5e5eeed694ab245bc819fb1a290a51b8ae66",
-              "size": 4499305,
-              "url": {
-                "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-darwin-arm64.tar.gz",
-                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-arm64.tar.gz",
-                "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-darwin-arm64.tar.gz"
-              }
-            },
-            {
-              "name": "samvideo-darwin-amd64",
-              "kind": "portable",
-              "sha256": "5479f5f2b6d33d0642288b9d4fb4b6bfce2a77720b283024ad676d2eb6e30013",
-              "size": 15958000,
-              "url": {
-                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-amd64",
-                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-amd64",
-                "ms": ""
-              }
-            },
             {
               "name": "samvideo-darwin-arm64",
               "kind": "portable",
@@ -1238,13 +1192,13 @@
               }
             },
             {
-              "name": "samvideo-darwin-arm64-cgo",
+              "name": "samvideo-darwin-amd64",
               "kind": "portable",
-              "sha256": "67600cb8dc2211dadf2cc4cfd766a9b962db1788c4a2b93c501b74c3a848d743",
-              "size": 15298978,
+              "sha256": "5479f5f2b6d33d0642288b9d4fb4b6bfce2a77720b283024ad676d2eb6e30013",
+              "size": 15958000,
               "url": {
-                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-arm64-cgo",
-                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-arm64-cgo",
+                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-amd64",
                 "ms": ""
               }
             }
@@ -1257,7 +1211,8 @@
         "linux": "curl -fsSL https://samai.cc/install.sh | bash -s -- samvideo",
         "win": "irm https://samai.cc/install.ps1 | iex"
       },
-      "updated": "2026-12-05T14:36:28+00:00"
+      "updated": "2026-12-05T14:36:28+00:00",
+      "released_at": "2026-12-08"
     },
     {
       "id": "ide",
