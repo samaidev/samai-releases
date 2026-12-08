@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-08T00:38:25+00:00",
+  "updated": "2026-12-08T01:11:28+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -534,17 +534,15 @@
       "platforms": [
         "win"
       ],
-      "latest": "3.4.19",
+      "latest": "3.4.39",
       "files": {
         "win": {
           "name": "SamIME-windows-x64-setup.exe",
           "kind": "installer",
-          "sha256": "655e8e7f86ba42b467f5da1527406ab2880707226d569ba30ef3e9955ad7d8aa",
-          "size": 61073874,
+          "sha256": "4f89e4c23c5685a28c38bd3df98a89184daa425f8a68b556f17bc930ce68ec3e",
+          "size": 42653086,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.19/SamIME-windows-x64-setup.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/samime-releases/resolve/main/v3.4.19/SamIME-windows-x64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhubaohua168/samime-releases/repo?Revision=master&FilePath=v3.4.19/SamIME-windows-x64-setup.exe"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.39/SamIME-windows-x64-setup.exe"
           }
         }
       },
