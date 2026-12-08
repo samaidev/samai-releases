@@ -526,17 +526,6 @@
           },
           "extras": [
             {
-              "name": "OpenBox-0.4.13-windows-amd64-setup.exe",
-              "kind": "installer",
-              "sha256": "265b21ab4f4bd1baa9388b5e5dac462c7ee1643d8a66970ba8feb0f87605751e",
-              "size": 7121572,
-              "url": {
-                "github": "https://github.com/samaidev/openbox/releases/download/v0.4.13/OpenBox-0.4.13-windows-amd64-setup.exe",
-                "hf": "https://huggingface.co/datasets/mojoz/openbox-releases/resolve/main/v0.4.13/OpenBox-0.4.13-windows-amd64-setup.exe",
-                "ms": ""
-              }
-            },
-            {
               "name": "openbox-windows-amd64.zip",
               "kind": "portable",
               "sha256": "5eeba7f710139563a53cb70650d2910eb319614f1ae8a6d15ee0c2327279961a",
