@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-08T02:12:34+00:00",
+  "updated": "2026-12-08T02:35:00+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -634,7 +634,7 @@
         "linux",
         "android"
       ],
-      "latest": "1.4.11",
+      "latest": "1.4.19",
       "files": {
         "android": {
           "name": "samcdp-android.apk",
@@ -683,14 +683,14 @@
           }
         },
         "win": {
-          "name": "SamCDP-1.4.11-windows-amd64-setup.exe",
+          "name": "SamCDP-1.4.19-windows-amd64-setup.exe",
           "kind": "installer",
-          "sha256": "6b4433243e9608774f6570945e6790309951a1ef344b8ace3fd7de9bb6084098",
-          "size": 10745343,
+          "sha256": "584d2fd7c63fe71d4bbd69f54e05f0712893556f35a4f9ca7504f43e449db420",
+          "size": 10746013,
           "url": {
-            "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/SamCDP-1.4.11-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/SamCDP-1.4.11-windows-amd64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/SamCDP-1.4.11-windows-amd64-setup.exe"
+            "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe",
+            "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe",
+            "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.19/SamCDP-1.4.19-windows-amd64-setup.exe"
           },
           "extras": [
             {
@@ -702,6 +702,17 @@
                 "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-windows-amd64.exe",
                 "hf": "https://huggingface.co/datasets/gasschina/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-windows-amd64.exe"
+              }
+            },
+            {
+              "name": "samcdp-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "bf28ff7afb8bc07b6572d8f7f0c62e8d6f6b008b7b24c0783dbc6602cf67ba3c",
+              "size": 23138816,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/samcdp-windows-amd64.exe",
+                "hf": "",
+                "ms": ""
               }
             }
           ]
