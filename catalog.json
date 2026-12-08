@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-08T02:35:00+00:00",
+  "updated": "2026-12-08T03:36:57+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1145,7 +1145,7 @@
         "mac",
         "linux"
       ],
-      "latest": "0.1.1",
+      "latest": "0.2.0",
       "files": {
         "win": {
           "name": "samvideo-windows-amd64.zip",
@@ -1157,7 +1157,19 @@
             "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-windows-amd64.zip",
             "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-windows-amd64.zip"
           },
-          "extras": []
+          "extras": [
+            {
+              "name": "samvideo-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "8f27abd360f4ad4f00b1c0154eb7b457352b684b5c1058970dca3afa3ae12c88",
+              "size": 16885760,
+              "url": {
+                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-windows-amd64.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-windows-amd64.exe",
+                "ms": ""
+              }
+            }
+          ]
         },
         "linux": {
           "name": "samvideo-linux-amd64.tar.gz",
@@ -1179,6 +1191,17 @@
                 "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-linux-arm64.tar.gz",
                 "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-linux-arm64.tar.gz",
                 "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-linux-arm64.tar.gz"
+              }
+            },
+            {
+              "name": "samvideo-linux-amd64",
+              "kind": "portable",
+              "sha256": "29bc32f700a23ec5691bf795d0ea30523e304dbfe1250ea40c8feacc928000c6",
+              "size": 15616800,
+              "url": {
+                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-linux-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-linux-amd64",
+                "ms": ""
               }
             }
           ]
@@ -1203,6 +1226,39 @@
                 "github": "https://github.com/samaidev/samvideo/releases/download/v0.1.1/samvideo-darwin-arm64.tar.gz",
                 "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.1.1/samvideo-darwin-arm64.tar.gz",
                 "ms": "https://modelscope.cn/api/v1/models/liuwei168/samvideo-releases/repo?Revision=master&FilePath=v0.1.1/samvideo-darwin-arm64.tar.gz"
+              }
+            },
+            {
+              "name": "samvideo-darwin-amd64",
+              "kind": "portable",
+              "sha256": "5479f5f2b6d33d0642288b9d4fb4b6bfce2a77720b283024ad676d2eb6e30013",
+              "size": 15958000,
+              "url": {
+                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-amd64",
+                "ms": ""
+              }
+            },
+            {
+              "name": "samvideo-darwin-arm64",
+              "kind": "portable",
+              "sha256": "135919a878eea51f038bdb53db764b11886c96267f0815c389671d8871882437",
+              "size": 15048594,
+              "url": {
+                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-arm64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-arm64",
+                "ms": ""
+              }
+            },
+            {
+              "name": "samvideo-darwin-arm64-cgo",
+              "kind": "portable",
+              "sha256": "67600cb8dc2211dadf2cc4cfd766a9b962db1788c4a2b93c501b74c3a848d743",
+              "size": 15298978,
+              "url": {
+                "github": "https://github.com/samaidev/samvideo/releases/download/v0.2.0/samvideo-darwin-arm64-cgo",
+                "hf": "https://huggingface.co/datasets/mojoz/samvideo-releases/resolve/main/v0.2.0/samvideo-darwin-arm64-cgo",
+                "ms": ""
               }
             }
           ]
