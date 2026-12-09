@@ -1200,35 +1200,35 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.62",
+      "latest": "1.2.63",
       "files": {
         "win": {
           "name": "phoneide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "e1d86dfc1c309cee797f599286ea756d644fd3b758650e10aab44020c621e451",
-          "size": 51406080,
+          "sha256": "6b5461834dc558ca506d9772d0937307a1a94dd37ddb856e4a3a71ea504555fa",
+          "size": 51357400,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.62/phoneide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/phoneide-windows-amd64.exe",
             "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
           }
         },
         "linux": {
           "name": "phoneide-linux-amd64",
           "kind": "script",
-          "sha256": "76780565f2998d1df3c66994ec350ac7672a2d726afc464e6fdb664d0fa05849",
+          "sha256": "2b24fff6cea8eec02b09f12a0092d1833451847986c7913cc4830f051c278f4d",
           "size": 2550,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.62/phoneide-linux-amd64",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/phoneide-linux-amd64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
           }
         },
         "mac": {
           "name": "phoneide-darwin-arm64",
           "kind": "script",
-          "sha256": "76780565f2998d1df3c66994ec350ac7672a2d726afc464e6fdb664d0fa05849",
+          "sha256": "2b24fff6cea8eec02b09f12a0092d1833451847986c7913cc4830f051c278f4d",
           "size": 2550,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.62/phoneide-darwin-arm64",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/phoneide-darwin-arm64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-darwin-arm64"
           }
         }
