@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-09T14:43:36+00:00",
+  "updated": "2026-12-09T14:49:20+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -50,8 +50,8 @@
         "win": {
           "name": "PCGuy-setup-1.4.38.exe",
           "kind": "installer",
-          "sha256": "d596fa84ec9ad90e845f2dc91a88e9fbe4a24adbdf5194764bf56d915ae823c2",
-          "size": 22858340,
+          "sha256": "1158111a99efef629e0a9caa2c068dc362407a6dceb88b5b7df4f3b281f1500f",
+          "size": 22859127,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.38/PCGuy-setup-1.4.38.exe"
           },
@@ -59,8 +59,8 @@
             {
               "name": "PCGuy-1.4.38-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "4cf6891ae5be22ca861365ae61bedf911ddda1a88401b7b01d1a09f1886aa1b0",
-              "size": 18825013,
+              "sha256": "31cdca03d13ede491bc80621a2e400a3ffda0b377f5b2a0237e7446ae22ce82c",
+              "size": 18825027,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.38/PCGuy-1.4.38-windows-amd64.zip"
               }
@@ -108,7 +108,7 @@
         "linux": {
           "name": "PCGuy-1.4.38-linux-amd64",
           "kind": "portable",
-          "sha256": "06ad98821d3084b3c4a946da08a8d83961c33d094983aed075657bf5251ce17a",
+          "sha256": "c0d76fb8d1fb21b841028f04ecb3f0ed2f76c7895119bb2e0848c32ead287d57",
           "size": 23426632,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.38/PCGuy-1.4.38-linux-amd64"
