@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-09T22:39:51+00:00",
+  "updated": "2026-12-09T23:09:09+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -578,24 +578,24 @@
         "win",
         "linux"
       ],
-      "latest": "3.4.42",
+      "latest": "3.4.43",
       "files": {
         "win": {
           "name": "SamIME-windows-x64-setup.exe",
           "kind": "installer",
-          "sha256": "79bbcbbc272ac45564f345d8f2d5bb685cc519fcb41549b5d0a74b5a4c081b0a",
-          "size": 42676622,
+          "sha256": "85e99945a9d5cf6e3acdd1f530d6239fe53a409c36860cb9dc3e0a662b49d2ec",
+          "size": 43098692,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.42/SamIME-windows-x64-setup.exe"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.43/SamIME-windows-x64-setup.exe"
           }
         },
         "linux": {
           "name": "SamIME-linux-x64.tar.gz",
           "kind": "portable",
-          "sha256": "aab3b94b04b5e76410bb173fcb3510ad7ee557bfc1d08c1514cd33fe3efaf23c",
-          "size": 51997969,
+          "sha256": "d30a0651d10e71ce65888d40c32d3f8954c8f3ac6edfd67466dc4f79f0f92bdb",
+          "size": 51997977,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.42/SamIME-linux-x64.tar.gz"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.43/SamIME-linux-x64.tar.gz"
           }
         }
       },
