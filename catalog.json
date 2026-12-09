@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-09T09:31:59+00:00",
+  "updated": "2026-12-09T19:10:51+08:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -722,17 +722,17 @@
         "mac",
         "linux"
       ],
-      "latest": "1.7.4",
+      "latest": "1.7.5",
       "files": {
         "win": {
-          "name": "SamVNC-1.7.4-windows-amd64-setup.exe",
+          "name": "SamVNC-1.7.5-windows-amd64-setup.exe",
           "kind": "installer",
-          "sha256": "0217e12455dc84e1540bddecd731256816f930708a6110640f66c395ee5a907a",
-          "size": 11225000,
+          "sha256": "b2e26951b56b972a5e952f6d80afc2ba0af81caccff7efd270f083f0273988cb",
+          "size": 11221571,
           "url": {
-            "github": "https://github.com/samaidev/samvnc/releases/download/v1.7.4/SamVNC-1.7.4-windows-amd64-setup.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.7.4/SamVNC-1.7.4-windows-amd64-setup.exe",
-            "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samvnc-releases/repo?Revision=master&FilePath=v1.7.4/SamVNC-1.7.4-windows-amd64-setup.exe"
+            "github": "https://github.com/samaidev/samvnc/releases/download/v1.7.5/SamVNC-1.7.5-windows-amd64-setup.exe",
+            "hf": "",
+            "ms": ""
           },
           "extras": [
             {
