@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-10T05:57:00+00:00",
+  "updated": "2026-12-10T06:06:38+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -68,21 +68,21 @@
           ]
         },
         "mac": {
-          "name": "PCGuy-1.4.42-macos-arm64.zip",
+          "name": "PCGuy-1.4.43-macos-arm64.zip",
           "kind": "portable",
-          "sha256": "8182ba4742aa67a7e3d91ac72ee2a9186d345f0c61b5b2b9f78ce9b4e9b02aff",
-          "size": 9249661,
+          "sha256": "30676f7fa3f6c9763d907476011c48df698c0fede936fd1fbcf8e44ad454a52b",
+          "size": 9251047,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.42/PCGuy-1.4.42-macos-arm64.zip"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-1.4.43-macos-arm64.zip"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.42-macos-amd64.zip",
+              "name": "PCGuy-1.4.43-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "74f36db5d0b395e5be106676a4c378929f83908857ee3ee4baf10b0bcb458775",
-              "size": 9637896,
+              "sha256": "731d91e4a5cd525c010d512b63973229d2571f001f20f99a5e75d72d76294f10",
+              "size": 9639245,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.42/PCGuy-1.4.42-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-1.4.43-macos-amd64.zip"
               }
             }
           ]
@@ -94,7 +94,18 @@
           "size": 23439016,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-1.4.43-linux-amd64"
-          }
+          },
+          "extras": [
+            {
+              "name": "PCGuy-1.4.43-linux-amd64.tar.gz",
+              "kind": "portable",
+              "sha256": "2bdffd4334331eb6b7c4fbdb6a6a61691ecf326e6e0a3aa04ae50baad5072be3",
+              "size": 10088094,
+              "url": {
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-1.4.43-linux-amd64.tar.gz"
+              }
+            }
+          ]
         }
       },
       "note": "源码走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/",
