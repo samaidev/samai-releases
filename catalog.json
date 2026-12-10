@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-10T05:48:14+00:00",
+  "updated": "2026-12-10T05:57:00+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,24 +45,24 @@
         "mac",
         "linux"
       ],
-      "latest": "1.4.42",
+      "latest": "1.4.43",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.42.exe",
+          "name": "PCGuy-setup-1.4.43.exe",
           "kind": "installer",
-          "sha256": "52afbae967741e425325f235889ca709cf4e837cb66319b0915f8df16c917923",
-          "size": 22861701,
+          "sha256": "eceef5d422adbbb690b497108e4a04ef82016d75ee146e0c0126985d44614b4e",
+          "size": 22859632,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.42/PCGuy-setup-1.4.42.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-setup-1.4.43.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.42-windows-amd64.zip",
+              "name": "PCGuy-1.4.43-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "0e535becb98d717551d989bcafb901b1849cadf2b58982a4634dace84571997c",
-              "size": 18825094,
+              "sha256": "8a94a06da411953a0d1f64fe8f4d874f00467ad60ffc79a88ae265d4b1586d75",
+              "size": 18825421,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.42/PCGuy-1.4.42-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-1.4.43-windows-amd64.zip"
               }
             }
           ]
@@ -88,24 +88,13 @@
           ]
         },
         "linux": {
-          "name": "PCGuy-1.4.42-linux-amd64",
+          "name": "PCGuy-1.4.43-linux-amd64",
           "kind": "portable",
-          "sha256": "c1c6e1b7067223c449137b93ff4c30841d7b9723e77e0e2a8f7fb514003a5111",
+          "sha256": "e9f6e8be5aa1a7f4cdde0fff29c6d5d7f733bd84811a00c8f5b8adbd15c6898e",
           "size": 23439016,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.42/PCGuy-1.4.42-linux-amd64"
-          },
-          "extras": [
-            {
-              "name": "PCGuy-1.4.42-linux-amd64.tar.gz",
-              "kind": "portable",
-              "sha256": "c8191a7b7f431b9ce6c4f63a8dd4ea6ff8c645fae076e46d1077247642e2f682",
-              "size": 10087710,
-              "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.42/PCGuy-1.4.42-linux-amd64.tar.gz"
-              }
-            }
-          ]
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.43/PCGuy-1.4.43-linux-amd64"
+          }
         }
       },
       "note": "源码走 wei 打包；面板集成代码见 samai_pack/pcguy_panel/",
