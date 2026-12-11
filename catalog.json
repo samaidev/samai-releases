@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-11T11:47:01+00:00",
+  "updated": "2026-12-11T12:57:17+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,24 +45,24 @@
         "mac",
         "linux"
       ],
-      "latest": "1.4.52",
+      "latest": "1.4.53",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.52.exe",
+          "name": "PCGuy-setup-1.4.53.exe",
           "kind": "installer",
-          "sha256": "a1e4a7a325c3d84436b769120c66a466407ac9b1372f0b761a75b60c41e1071f",
-          "size": 22998354,
+          "sha256": "12ac10e3fca48f75ace806058b9113edb319cf5befa120474ad82922712f775b",
+          "size": 22997512,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-setup-1.4.52.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.53/PCGuy-setup-1.4.53.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.52-windows-amd64.zip",
+              "name": "PCGuy-1.4.53-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "7ac141a803f187a99535dc33444df58e812ba366599c947f0580114b18b92515",
-              "size": 18995091,
+              "sha256": "9cc6cc9a5fe9b1be7c6330ea925ef8ab1d313ae56d2ea4d41c171d44e5adc500",
+              "size": 18996069,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.53/PCGuy-1.4.53-windows-amd64.zip"
               }
             }
           ]
