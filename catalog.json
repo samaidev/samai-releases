@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-11T00:16:58+00:00",
+  "updated": "2026-12-11T01:11:09+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -50,8 +50,8 @@
         "win": {
           "name": "PCGuy-setup-1.4.47.exe",
           "kind": "installer",
-          "sha256": "952114f2cc3e40c2274d5c0b89d9b6c15a0036e503983d30be8d133f2df1d6a3",
-          "size": 22862387,
+          "sha256": "7d019ba2b63377f276c248c23fdb954daf176e1086309233139d78496ad26c19",
+          "size": 22862383,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.47/PCGuy-setup-1.4.47.exe"
           },
@@ -59,7 +59,7 @@
             {
               "name": "PCGuy-1.4.47-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "9a17df7f2cd5c9f2c2919a016ce1ce48b1de91e5a1769528fb79772356389323",
+              "sha256": "157d5e71a7101c3d72fdd6989e559a455377d5c65163645aebeda76626478891",
               "size": 18825388,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.47/PCGuy-1.4.47-windows-amd64.zip"
@@ -870,7 +870,8 @@
           "sha256": "87d77a1808df92d027cf77da9c02766dd553b23e8e6f74d4f0052b250b690d76",
           "size": 35476568,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.233/teambot-macos-universal.tar.gz"
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.233/teambot-macos-universal.tar.gz",
+            "site": "https://teambot.samai.cc/downloads/teambot-macos-universal.tar.gz"
           }
         }
       },
@@ -1236,30 +1237,30 @@
         "win": {
           "name": "phoneide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "85d049465af65599085b6654c53bf128965ed35a3a059c7332d2a9ccf403caf1",
-          "size": 51358132,
+          "sha256": "4934547db6d2db796ab90a43f3171f896a7ddf2352cafb0e0055cb4d83357990",
+          "size": 51357070,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/phoneide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/phoneide-windows-amd64.exe",
             "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
           }
         },
         "linux": {
           "name": "phoneide-linux-amd64",
           "kind": "script",
-          "sha256": "2b24fff6cea8eec02b09f12a0092d1833451847986c7913cc4830f051c278f4d",
+          "sha256": "8ca86e2c9812e3e469849f24515a6d9d9dfffa10274e1e4124d6d86c61ca81f3",
           "size": 2550,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/phoneide-linux-amd64",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/phoneide-linux-amd64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
           },
           "extras": [
             {
               "name": "phoneide-linux-arm64",
               "kind": "script",
-              "sha256": "2b24fff6cea8eec02b09f12a0092d1833451847986c7913cc4830f051c278f4d",
+              "sha256": "8ca86e2c9812e3e469849f24515a6d9d9dfffa10274e1e4124d6d86c61ca81f3",
               "size": 2550,
               "url": {
-                "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/phoneide-linux-arm64",
+                "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/phoneide-linux-arm64",
                 "site": "https://phoneide.samai.cc/downloads/phoneide-linux-arm64"
               }
             }
@@ -1271,7 +1272,8 @@
           "sha256": "465d7595ad2d53911f11a50b8b4472f1902767607ead29876e8e49ce8ce99e5a",
           "size": 58435226,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/SamIDE-macos-universal.dmg"
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/SamIDE-macos-universal.dmg",
+            "site": "https://phoneide.samai.cc/downloads/SamIDE-macos-universal.dmg"
           }
         }
       },
