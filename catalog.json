@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-11T09:52:48+00:00",
+  "updated": "2026-12-11T11:20:43+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -50,8 +50,8 @@
         "win": {
           "name": "PCGuy-setup-1.4.51.exe",
           "kind": "installer",
-          "sha256": "21459563ddcf41f633b59cd5f7b745c3de24e3d91a10a7b7544eadeece9b4ed7",
-          "size": 22991631,
+          "sha256": "e4cc513910a6cccc2ed87937244a6f8fb84a70a692194c249c2594f62c618924",
+          "size": 22995728,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-setup-1.4.51.exe"
           },
@@ -59,8 +59,8 @@
             {
               "name": "PCGuy-1.4.51-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "a12ce6f95188aba5cf63be53d2a1622e484b221b683ccd81ab9685bad7fe095c",
-              "size": 18989745,
+              "sha256": "85fadb84193b59f9f36850652dc3ecaa503a212e7e25dd8a8c021428cdd7034b",
+              "size": 18995118,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-windows-amd64.zip"
               }
@@ -70,8 +70,8 @@
         "mac": {
           "name": "PCGuy-1.4.51-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "82f753603e50bd93c30e1492a99f113322937943910877e2c897f3f03463bd80",
-          "size": 10132650,
+          "sha256": "8d607bc9420487d9097451daf959c2f619f5e561d93f91a78c517a5c8f16c9d6",
+          "size": 10136371,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-arm64.dmg"
           },
@@ -79,8 +79,8 @@
             {
               "name": "PCGuy-1.4.51-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "7108484ad2264fa674b3010ad9291e19dc0fa6d73fdf13af2692836dd1638611",
-              "size": 10663465,
+              "sha256": "baeb42ba8f4aeaa6f7563fdeca0461eed876249c0f17aca50a6049818a5c88f4",
+              "size": 10672881,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-amd64.dmg"
               }
@@ -88,8 +88,8 @@
             {
               "name": "PCGuy-1.4.51-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "81ceac5aeffbd17c08e4255ffb1ebb336dc93c8b1b6e5dccb170bdc419198391",
-              "size": 10137244,
+              "sha256": "dcc7780ecff99edd67a9722e9741a732a28d669b58a4746749b07689e0ac372c",
+              "size": 10141961,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-arm64.zip"
               }
@@ -97,8 +97,8 @@
             {
               "name": "PCGuy-1.4.51-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "061426342f0f076da99685c8f488f1a8234838b7a998624e2ed338ebce2a70c2",
-              "size": 10682183,
+              "sha256": "7dfc24266a0f6afb6dcafa96867cb336b1205c61eb7461d5ea4c44574adc8c5c",
+              "size": 10685878,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-amd64.zip"
               }
@@ -108,8 +108,8 @@
         "linux": {
           "name": "PCGuy-1.4.51-linux-amd64",
           "kind": "portable",
-          "sha256": "65643a62599e9cdeae9437c551419a922d078b514ea61bd6e7337c1b2668794f",
-          "size": 24127240,
+          "sha256": "90e194fdd132d45e36ab5116cedaa50b18be770587b63dd2f55b1793a35af12b",
+          "size": 24139560,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-linux-amd64"
           }
