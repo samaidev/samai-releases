@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-11T01:26:23+00:00",
+  "updated": "2026-12-11T08:30:30+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.4.48",
+      "latest": "1.4.49",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.48.exe",
+          "name": "PCGuy-setup-1.4.49.exe",
           "kind": "installer",
-          "sha256": "9ff00169f335bc79dfef102bb817c66f6c464f4a59d5f7505b3868a1a4d3adde",
-          "size": 22862765,
+          "sha256": "6aceb34e143a18f6a8beb794754736820e25a3e1dedf3ff65e134adfad2d4fe4",
+          "size": 22911251,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-setup-1.4.48.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-setup-1.4.49.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.48-windows-amd64.zip",
+              "name": "PCGuy-1.4.49-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "3f168fe0ab434786fb6b06d135c3930969f0a51e7e3b479730338d2b21101ad9",
-              "size": 18825907,
+              "sha256": "5cbadc5465f48249c04899f12b5b156253086e4f63c8fb3cabc936855b5ea07b",
+              "size": 18893782,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-1.4.48-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-1.4.49-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.4.48-macos-arm64.dmg",
+          "name": "PCGuy-1.4.49-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "00e20f85d65e595cfbe6442d4027b616375c3d2e4ab9e96edf8fefa94e3c29ec",
-          "size": 9513023,
+          "sha256": "3c33914bd0052a58e78fc6379c3a87556661c755f7a21da5c7240d48bdc60122",
+          "size": 9573186,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-1.4.48-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-1.4.49-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.48-macos-amd64.dmg",
+              "name": "PCGuy-1.4.49-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "457ce07ac05b33ac1e26e1a4e9dc0137e2d9e56a459465c66ae589b049c1755e",
-              "size": 10040391,
+              "sha256": "77788ee614afb7897ef23ef0229554ed1c8a2418ae71ee12ba4836e3fdf5d086",
+              "size": 10106159,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-1.4.48-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-1.4.49-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.4.48-macos-arm64.zip",
+              "name": "PCGuy-1.4.49-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "d9d5fc8eea5c9bb39c8e5af6cc777065a74fccff2b7d6bcf65c17c18f8453a4b",
-              "size": 9521473,
+              "sha256": "06674712732f1fa67575a7d2b35751e3abbf4ecf275593e2f7860514fc25e8e9",
+              "size": 9580752,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-1.4.48-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-1.4.49-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.4.48-macos-amd64.zip",
+              "name": "PCGuy-1.4.49-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "d6841ecdbf922d7ed716c250fd353a160669d3be8064bca297c4059508343a0d",
-              "size": 10055740,
+              "sha256": "463d461e109a625bde3c57b192a86d8f7696b4858b50ae1edaeb8f15df68cce6",
+              "size": 10120078,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-1.4.48-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-1.4.49-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.4.48-linux-amd64",
+          "name": "PCGuy-1.4.49-linux-amd64",
           "kind": "portable",
-          "sha256": "9e44ed726484dff2addf5c27b5529d082232b7d785b7921ad8724da97a7a378c",
-          "size": 23443112,
+          "sha256": "5cd1cfdbbb819dcaf950754c4f2dc96f9c7b3a4c307382f655572a3dc625e7ba",
+          "size": 23586696,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.48/PCGuy-1.4.48-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.49/PCGuy-1.4.49-linux-amd64"
           }
         }
       },
@@ -1232,35 +1232,35 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.64",
+      "latest": "1.2.66",
       "files": {
         "win": {
           "name": "phoneide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "4934547db6d2db796ab90a43f3171f896a7ddf2352cafb0e0055cb4d83357990",
-          "size": 51357070,
+          "sha256": "1bfc496f4061c893ef06bbe5fefcbe4c2e7658426d2670f7a4d8e046cc2d6bb6",
+          "size": 51356840,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/phoneide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.66/phoneide-windows-amd64.exe",
             "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
           }
         },
         "linux": {
           "name": "phoneide-linux-amd64",
           "kind": "script",
-          "sha256": "8ca86e2c9812e3e469849f24515a6d9d9dfffa10274e1e4124d6d86c61ca81f3",
+          "sha256": "f3c61684c086643fbfec5f6d44ce85e513023d2b683979110847e8ce4ca49938",
           "size": 2550,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/phoneide-linux-amd64",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.66/phoneide-linux-amd64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
           },
           "extras": [
             {
               "name": "phoneide-linux-arm64",
               "kind": "script",
-              "sha256": "8ca86e2c9812e3e469849f24515a6d9d9dfffa10274e1e4124d6d86c61ca81f3",
+              "sha256": "f3c61684c086643fbfec5f6d44ce85e513023d2b683979110847e8ce4ca49938",
               "size": 2550,
               "url": {
-                "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/phoneide-linux-arm64",
+                "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.66/phoneide-linux-arm64",
                 "site": "https://phoneide.samai.cc/downloads/phoneide-linux-arm64"
               }
             }
@@ -1269,10 +1269,10 @@
         "mac": {
           "name": "SamIDE-macos-universal.dmg",
           "kind": "dmg",
-          "sha256": "465d7595ad2d53911f11a50b8b4472f1902767607ead29876e8e49ce8ce99e5a",
-          "size": 58435226,
+          "sha256": "658432ec8c664bf374e78cc0991e16347e7139b2d303aba297926026ac6ed576",
+          "size": 58645841,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/SamIDE-macos-universal.dmg",
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.66/SamIDE-macos-universal.dmg",
             "site": "https://phoneide.samai.cc/downloads/SamIDE-macos-universal.dmg"
           }
         }
