@@ -865,13 +865,12 @@
           }
         },
         "mac": {
-          "name": "teambot-macos-x64.tar.gz",
+          "name": "teambot-macos-universal.tar.gz",
           "kind": "portable",
-          "sha256": "30b8eac41a1b50e4f31896ec0250650570ca44d27bf9a5ebe503ff2f01a8be3c",
-          "size": 54821378,
+          "sha256": "87d77a1808df92d027cf77da9c02766dd553b23e8e6f74d4f0052b250b690d76",
+          "size": 35476568,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.232/teambot-macos-x64.tar.gz",
-            "site": "https://teambot.samai.cc/downloads/teambot-macos-x64.tar.gz"
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.233/teambot-macos-universal.tar.gz"
           }
         }
       },
@@ -1232,7 +1231,7 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.63",
+      "latest": "1.2.64",
       "files": {
         "win": {
           "name": "phoneide-windows-amd64.exe",
@@ -1267,13 +1266,12 @@
           ]
         },
         "mac": {
-          "name": "SamIDE-macos-x64.dmg",
+          "name": "SamIDE-macos-universal.dmg",
           "kind": "dmg",
-          "sha256": "c8eac709a7af184c56e823bd264d70cdf1a08ef53ca9bc9bd194ec0892615100",
-          "size": 37707701,
+          "sha256": "465d7595ad2d53911f11a50b8b4472f1902767607ead29876e8e49ce8ce99e5a",
+          "size": 58435226,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.63/SamIDE-macos-x64.dmg",
-            "site": "https://phoneide.samai.cc/downloads/SamIDE-macos-x64.dmg"
+            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.64/SamIDE-macos-universal.dmg"
           }
         }
       },
