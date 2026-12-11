@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-11T11:20:43+00:00",
+  "updated": "2026-12-11T11:47:01+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.4.51",
+      "latest": "1.4.52",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.51.exe",
+          "name": "PCGuy-setup-1.4.52.exe",
           "kind": "installer",
-          "sha256": "e4cc513910a6cccc2ed87937244a6f8fb84a70a692194c249c2594f62c618924",
-          "size": 22995728,
+          "sha256": "a1e4a7a325c3d84436b769120c66a466407ac9b1372f0b761a75b60c41e1071f",
+          "size": 22998354,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-setup-1.4.51.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-setup-1.4.52.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.51-windows-amd64.zip",
+              "name": "PCGuy-1.4.52-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "85fadb84193b59f9f36850652dc3ecaa503a212e7e25dd8a8c021428cdd7034b",
-              "size": 18995118,
+              "sha256": "7ac141a803f187a99535dc33444df58e812ba366599c947f0580114b18b92515",
+              "size": 18995091,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.4.51-macos-arm64.dmg",
+          "name": "PCGuy-1.4.52-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "8d607bc9420487d9097451daf959c2f619f5e561d93f91a78c517a5c8f16c9d6",
-          "size": 10136371,
+          "sha256": "d4f320722cf713b51bdfe1ea2eaa5e0b1e61e7ceac0e07683b438b89e72e512c",
+          "size": 10136372,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.51-macos-amd64.dmg",
+              "name": "PCGuy-1.4.52-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "baeb42ba8f4aeaa6f7563fdeca0461eed876249c0f17aca50a6049818a5c88f4",
-              "size": 10672881,
+              "sha256": "becdc9218694353425c797399b72f1d55be65fe28bd63ff9eb08c516ae0d4326",
+              "size": 10672885,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.4.51-macos-arm64.zip",
+              "name": "PCGuy-1.4.52-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "dcc7780ecff99edd67a9722e9741a732a28d669b58a4746749b07689e0ac372c",
-              "size": 10141961,
+              "sha256": "e0f68481cab0fd0279cc57fb2c12315889621506c2a82afdd6d669b8eaa50f29",
+              "size": 10141986,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.4.51-macos-amd64.zip",
+              "name": "PCGuy-1.4.52-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "7dfc24266a0f6afb6dcafa96867cb336b1205c61eb7461d5ea4c44574adc8c5c",
-              "size": 10685878,
+              "sha256": "67a8e18c7e8d32c384ffa464594a3963e32180476afc627a0fa1ab37934eccfc",
+              "size": 10685888,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.4.51-linux-amd64",
+          "name": "PCGuy-1.4.52-linux-amd64",
           "kind": "portable",
-          "sha256": "90e194fdd132d45e36ab5116cedaa50b18be770587b63dd2f55b1793a35af12b",
+          "sha256": "7fdc2a6c00d1ecaa09ef7d0d4477fbe109b970a0dde2ebcb9021460694c245d8",
           "size": 24139560,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.51/PCGuy-1.4.51-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.52/PCGuy-1.4.52-linux-amd64"
           }
         }
       },
@@ -948,24 +948,24 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.155",
+      "latest": "0.32.164",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "dbc8f25a44d450c2ccbae347636c64e972405e3667d650013c65295ae750e218",
-          "size": 62779392,
+          "sha256": "130ef0982d9270dfae9ac3daf4d5e64128eab9610bdb26f20e3834b3d6a15c6b",
+          "size": 63031296,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-windows-amd64.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "portable",
-              "sha256": "ca93caa764904ff7e766c7a6a318005511948362e2c7a71b896cf5d77244d203",
-              "size": 60492800,
+              "sha256": "fca1f955a0a4dbc0add833ecdc003e668bc34f9b9c045d5eec7cccd19242c45a",
+              "size": 60724224,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-windows-arm64.exe"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-windows-arm64.exe"
               }
             }
           ]
@@ -973,19 +973,19 @@
         "mac": {
           "name": "zagent-darwin-amd64.app.zip",
           "kind": "portable",
-          "sha256": "918995685da3595b35adf9848f40a4c7e7514c0250a384d2a13367fdd31c9df2",
-          "size": 24344071,
+          "sha256": "967fd1218d7b4843ad51da9d18d9f7af360401d708ab1de00869ca5661366b94",
+          "size": 24744936,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-darwin-amd64.app.zip"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-darwin-amd64.app.zip"
           },
           "extras": [
             {
               "name": "zagent-darwin-arm64.app.zip",
               "kind": "portable",
-              "sha256": "17da625cbee4329bd36a200501e6347529e301fd95cf73b13e5fdc8ffad2af4e",
-              "size": 24044583,
+              "sha256": "5af8c4d77e53bbfd64d455da32e83d73861ae83e06cd8a1abab6e4cbfc0a8424",
+              "size": 24123111,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-darwin-arm64.app.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-darwin-arm64.app.zip"
               }
             }
           ]
@@ -993,30 +993,30 @@
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "sha256": "adaafe994aed57fef65b582e27786d9c5a14fc7f678be0824f540ddc26a0557d",
-          "size": 61993122,
+          "sha256": "d5f2b8a18a251d3b35e12de93adb5310894b711f93068f5c67c22d745179d92e",
+          "size": 62234786,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-linux-amd64"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-linux-amd64"
           },
           "extras": [
             {
               "name": "zagent-linux-arm64",
               "kind": "portable",
-              "sha256": "909e08987436081b0929b5568dc4364c18d25140f2d087ce8e51cbf8ccb67e61",
-              "size": 60162210,
+              "sha256": "6556298ad2fb20bad41d15a54db2a8dec60746cc593300cadf364383a4555671",
+              "size": 60358818,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-linux-arm64"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-linux-arm64"
               }
             }
           ]
         },
         "android": {
-          "name": "zagent-android-arm64-0.32.155.apk",
+          "name": "zagent-android-arm64-0.32.164.apk",
           "kind": "portable",
-          "sha256": "4a4935b64098e3b37dc84ffd7f01f4b10ea28ba8b3802fc698cee4159e59ef76",
-          "size": 291653452,
+          "sha256": "bdd6199b7baec6c414d3728f13e5b7447231854004f26f7964174dceb878d2a2",
+          "size": 291750368,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.155/zagent-android-arm64-0.32.155.apk"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.164/zagent-android-arm64-0.32.164.apk"
           }
         }
       },
