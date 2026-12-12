@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-12T12:11:47+00:00",
+  "updated": "2026-12-12T12:26:50+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,24 +45,24 @@
         "mac",
         "linux"
       ],
-      "latest": "1.4.70",
+      "latest": "1.4.71",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.70.exe",
+          "name": "PCGuy-setup-1.4.71.exe",
           "kind": "installer",
-          "sha256": "59e3153c188feb7d42fd9605f59da5433b1b3975699d05b0a63f05893121a3d3",
-          "size": 23042019,
+          "sha256": "2080517693476ca6c31a2f0ed0da125dd2a2d9559529563b20f7813a51792596",
+          "size": 23043498,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.70/PCGuy-setup-1.4.70.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.71/PCGuy-setup-1.4.71.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.70-windows-amd64.zip",
+              "name": "PCGuy-1.4.71-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "f552ca61ab493c304a10b2c60a24889060ec3eb1af3f01f7c09be9f8c776fb61",
-              "size": 19079719,
+              "sha256": "b32394510e017b12c559e868a9b74780445601fe52021e90bffea800e8990f20",
+              "size": 19084529,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.70/PCGuy-1.4.70-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.71/PCGuy-1.4.71-windows-amd64.zip"
               }
             }
           ]
@@ -106,12 +106,12 @@
           ]
         },
         "linux": {
-          "name": "PCGuy-1.4.70-linux-amd64",
+          "name": "PCGuy-1.4.71-linux-amd64",
           "kind": "portable",
-          "sha256": "54b4b6dffa1f799a6885e26a272e83a27df42d499a9e895b2b6b0778e468d6af",
-          "size": 24200584,
+          "sha256": "ba12e2cbfc468e1cfe1ffd0277c4382ad6bd22ebc13664c6948d86252805f47f",
+          "size": 24212872,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.70/PCGuy-1.4.70-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.71/PCGuy-1.4.71-linux-amd64"
           }
         }
       },
