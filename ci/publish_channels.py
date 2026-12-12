@@ -262,12 +262,20 @@ def main() -> int:
             continue  # 校验文件随产物一起上传，但不写入 catalog
         rel = f"{version_dir}/{f.name}"
         hf_url = ms_url = ""
+        # 单一镜像渠道挂了不能拖垮整个发布：上传失败只降级（该渠道 url 留空），
+        # catalog 照常回写 GitHub，安装器会自动跳过没有 url 的渠道。
         if os.environ.get("HF_TOKEN"):
-            hf_url = upload_hf(f, rel, hf_repo)
-            print(f"[publish] HF ok: {hf_url}")
+            try:
+                hf_url = upload_hf(f, rel, hf_repo)
+                print(f"[publish] HF ok: {hf_url}")
+            except Exception as e:
+                print(f"[publish] WARN: HF upload failed, {f.name} 不含 HF 渠道 ({str(e)[:160]})")
         if os.environ.get("MS_TOKEN"):
-            ms_url = upload_ms(f, rel, ms_repo)
-            print(f"[publish] MS ok: {ms_url}")
+            try:
+                ms_url = upload_ms(f, rel, ms_repo)
+                print(f"[publish] MS ok: {ms_url}")
+            except Exception as e:
+                print(f"[publish] WARN: MS upload failed, {f.name} 不含 MS 渠道 ({str(e)[:160]})")
         plat = detect_platform(f.name, args.platform)
         if plat:
             update_catalog(catalog_path, args.product, args.version,
@@ -276,9 +284,15 @@ def main() -> int:
 
     # catalog.json 本身也推到本产品的 MS/HF 仓，保证任一渠道可引导
     if os.environ.get("HF_TOKEN"):
-        upload_hf(catalog_path, "catalog.json", hf_repo)
+        try:
+            upload_hf(catalog_path, "catalog.json", hf_repo)
+        except Exception as e:
+            print(f"[publish] WARN: catalog -> HF skipped ({str(e)[:120]})")
     if os.environ.get("MS_TOKEN"):
-        upload_ms(catalog_path, "catalog.json", ms_repo)
+        try:
+            upload_ms(catalog_path, "catalog.json", ms_repo)
+        except Exception as e:
+            print(f"[publish] WARN: catalog -> MS skipped ({str(e)[:120]})")
 
     # 回写统一 catalog 仓（GitHub Contents API）
     catalog_repo = cat0["channels"]["github"]["catalog_repo"]
