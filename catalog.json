@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-12T09:25:33+00:00",
+  "updated": "2026-12-12T09:26:57+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
