@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-13T06:14:30+00:00",
+  "updated": "2026-12-13T06:29:38+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -655,8 +655,8 @@
         "mac": {
           "name": "oneapi-darwin-amd64",
           "kind": "binary",
-          "sha256": "7cb7f3c1e272fd890af82091f4d9a94e3f879abfd7bc9d946224710faae3e289",
-          "size": 16043824,
+          "sha256": "ca6bd2e8683aaa095bae0bd4e7c6d4f85fb3146c92d8364dd84a972e7b4f7e3a",
+          "size": 16047920,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-darwin-amd64",
             "site": "https://samai.cc/oneapi/downloads/oneapi-darwin-amd64"
