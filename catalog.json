@@ -131,7 +131,9 @@
       "visibility": "public",
       "build": "github-actions",
       "platforms": [
-        "win"
+        "win",
+        "mac",
+        "linux"
       ],
       "latest": "0.8.35",
       "files": {
