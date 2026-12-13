@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-13T13:32:22+00:00",
+  "updated": "2026-12-13T13:48:39+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -557,42 +557,42 @@
         "linux",
         "mac"
       ],
-      "latest": "3.4.61",
+      "latest": "3.4.62",
       "files": {
         "win": {
           "name": "SamIME-windows-x64-setup.exe",
           "kind": "installer",
-          "sha256": "21f989ef92d713889ad719ab926d22ea211ccc9ee1d768c4060b5fe0d7bab2e3",
-          "size": 43023018,
+          "sha256": "2547ea45d322f0c284c194ca22b3752c8732c4fe6429d958cc381468b9a1abbe",
+          "size": 43027744,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.61/SamIME-windows-x64-setup.exe"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-windows-x64-setup.exe"
           }
         },
         "linux": {
           "name": "SamIME-linux-x64.tar.gz",
           "kind": "portable",
-          "sha256": "7a82e7866729f64e94960a562ef7fc8b4ab0e6a889c4de3b06b58fd2ea8db33b",
-          "size": 51997932,
+          "sha256": "f773f40c8967159f5ed68d1f851834f43c13709a6dd9bd3489f12f8ee88d3943",
+          "size": 51997885,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.61/SamIME-linux-x64.tar.gz"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-linux-x64.tar.gz"
           }
         },
         "mac": {
           "name": "SamIME-mac-arm64.tar.gz",
           "kind": "portable",
-          "sha256": "56c0c86805461e8cc00c06796e6cfdd8b383bb099e38059016feb6156107299e",
-          "size": 52987587,
+          "sha256": "df0752720171f3cf856b05cdffd013a863b986e8ef38f85a5d0a5367bc626e75",
+          "size": 52987547,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.61/SamIME-mac-arm64.tar.gz"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-mac-arm64.tar.gz"
           },
           "extras": [
             {
               "name": "SamIME-mac-x64.tar.gz",
               "kind": "portable",
-              "sha256": "8ee7660d005bd8dc617f7abb5bb81413e86b87f07c869766031f0c70c5c9201b",
-              "size": 52693148,
+              "sha256": "f3cc166b6bbe54cbaa297a2760bdfd14b8eacc790a906c6bd9b57f1630ea1f27",
+              "size": 52693115,
               "url": {
-                "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.61/SamIME-mac-x64.tar.gz"
+                "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-mac-x64.tar.gz"
               }
             }
           ]
@@ -686,6 +686,17 @@
                 "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-windows-amd64.exe",
                 "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-windows-amd64.exe"
+              }
+            },
+            {
+              "name": "samcdp-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "bf28ff7afb8bc07b6572d8f7f0c62e8d6f6b008b7b24c0783dbc6602cf67ba3c",
+              "size": 23138816,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/samcdp-windows-amd64.exe",
+                "hf": "",
+                "ms": ""
               }
             }
           ]
