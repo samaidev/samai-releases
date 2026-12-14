@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-14T23:00:02+00:00",
+  "updated": "2026-12-14T23:27:10+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -928,7 +928,7 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.193",
+      "latest": "0.32.195",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
