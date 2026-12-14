@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-14T02:47:00+00:00",
+  "updated": "2026-12-14T02:54:01+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -559,42 +559,42 @@
         "linux",
         "mac"
       ],
-      "latest": "3.4.62",
+      "latest": "3.4.63",
       "files": {
         "win": {
           "name": "SamIME-windows-x64-setup.exe",
           "kind": "installer",
-          "sha256": "2547ea45d322f0c284c194ca22b3752c8732c4fe6429d958cc381468b9a1abbe",
-          "size": 43027744,
+          "sha256": "9bcb8eedaedf1e590d936ded9c900058d1c71152330e4c5837e82d6b5b3d3452",
+          "size": 43032928,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-windows-x64-setup.exe"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.63/SamIME-windows-x64-setup.exe"
           }
         },
         "linux": {
           "name": "SamIME-linux-x64.tar.gz",
           "kind": "portable",
-          "sha256": "f773f40c8967159f5ed68d1f851834f43c13709a6dd9bd3489f12f8ee88d3943",
-          "size": 51997885,
+          "sha256": "ac7ffec4cdc59f8014404fc41f7d90089148c351db9b6a8d5fd807c575fae809",
+          "size": 51997926,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-linux-x64.tar.gz"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.63/SamIME-linux-x64.tar.gz"
           }
         },
         "mac": {
           "name": "SamIME-mac-arm64.tar.gz",
           "kind": "portable",
-          "sha256": "df0752720171f3cf856b05cdffd013a863b986e8ef38f85a5d0a5367bc626e75",
-          "size": 52987547,
+          "sha256": "b609322fcb8adcdb18158d402952be82f6ea1820dd669b6abe062459938b2248",
+          "size": 52987568,
           "url": {
-            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-mac-arm64.tar.gz"
+            "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.63/SamIME-mac-arm64.tar.gz"
           },
           "extras": [
             {
               "name": "SamIME-mac-x64.tar.gz",
               "kind": "portable",
-              "sha256": "f3cc166b6bbe54cbaa297a2760bdfd14b8eacc790a906c6bd9b57f1630ea1f27",
-              "size": 52693115,
+              "sha256": "0428bec2f1c8fc0525ef7e391d71e88ec98b752ac30b1ff6977b04344dab6eb1",
+              "size": 52693051,
               "url": {
-                "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.62/SamIME-mac-x64.tar.gz"
+                "github": "https://github.com/samaidev/samime_r/releases/download/v3.4.63/SamIME-mac-x64.tar.gz"
               }
             }
           ]
