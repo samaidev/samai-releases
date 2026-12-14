@@ -893,7 +893,7 @@
      "sha256": "7c0fa3068bf9192f4e574a7487f5709089cb3209cb39289ba96d226919f7c793",
      "size": 16047920,
      "url": {
-      "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.0.4/oneapi-darwin-amd64",
+      "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-darwin-amd64",
       "site": "https://samai.cc/oneapi/downloads/oneapi-darwin-amd64"
      }
     },
