@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-15T05:54:14+00:00",
+  "updated": "2026-12-15T06:26:33+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -880,8 +880,8 @@
         "win": {
           "name": "oneapi-windows-amd64.exe",
           "kind": "binary",
-          "sha256": "a27e3b0f95da295745b1c3f940ee8e730dcadb50418c5c5047a33133287cfa6e",
-          "size": 16636928,
+          "sha256": "fc6ae8c9bdd6f1d1851b45bb6c0df9e81c0480a315d5d788b5827aae2d61bf7d",
+          "size": 16683520,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-windows-amd64.exe",
             "site": "https://samai.cc/oneapi/downloads/oneapi-windows-amd64.exe"
@@ -900,8 +900,8 @@
         "linux": {
           "name": "oneapi-linux-amd64",
           "kind": "portable",
-          "sha256": "5556c5ceaffc2cf32e3308412f2421c58cb36bee215f86f82b8fced292131f5e",
-          "size": 16121256,
+          "sha256": "69ad129699e9dff4fc088f7607f4ce1e157c4f05393169c58776af8caa4238ef",
+          "size": 16195104,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-linux-amd64",
             "site": "https://samai.cc/oneapi/downloads/oneapi-linux-amd64"
