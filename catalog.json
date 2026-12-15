@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-15T11:07:42+00:00",
+  "updated": "2026-12-15T16:53:03+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -928,33 +928,33 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.205",
+      "latest": "0.32.206",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 63517184,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.205/zagent-windows-amd64.exe",
+          "size": 63525376,
+          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-windows-amd64.exe",
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61176832,
-              "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.205/zagent-windows-arm64.exe"
+              "size": 61182976,
+              "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-windows-arm64.exe"
             }
           ]
         },
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 24801311,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.205/zagent-darwin-arm64.app.zip"
+          "size": 24803049,
+          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-darwin-arm64.app.zip"
         },
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "size": 63135906,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.205/zagent-linux-amd64"
+          "size": 63148194,
+          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-linux-amd64"
         },
         "android": {
           "name": "zagent-android-arm64-0.32.172.apk",
@@ -986,12 +986,12 @@
         "mac",
         "linux"
       ],
-      "latest": "1.9.12",
+      "latest": "1.9.13",
       "files": {
         "win": {
           "name": "samcommand-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "9c5fdd9d17bc4a191a4ce214e82ef07731f59e69d57156471cd10c4d0d464097",
+          "sha256": "ca79a3b018182bc274774e9843820157823fd26a0ffae65ab483a442f612487f",
           "size": 9083392,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-windows-amd64.exe"
@@ -1000,8 +1000,8 @@
         "mac": {
           "name": "samcommand-darwin-amd64",
           "kind": "portable",
-          "sha256": "927da01d776a6d857573c2b98aae3a847b7bb42067e5f01559789b4cd2d81962",
-          "size": 8935920,
+          "sha256": "1129a17a8485316976f59ba8e3872928a873ae567cff5a378fd1de51ddae56f4",
+          "size": 8935936,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-amd64"
           },
@@ -1009,7 +1009,7 @@
             {
               "name": "samcommand-darwin-arm64",
               "kind": "portable",
-              "sha256": "f19ea189f45c61005168b17f812fb6626f403bc93db7935e1543b21b7ca39eae",
+              "sha256": "da930ac93a8031c0ff9a69985f5e1a315f9a355afa23f25f430e4b8637a989c3",
               "size": 8315986,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-arm64"
@@ -1020,7 +1020,7 @@
         "linux": {
           "name": "samcommand-linux-amd64",
           "kind": "portable",
-          "sha256": "1bc0dfd40bbbf4d096c28de46ffbb6b52bb2f3c52797c72e2465989566fb08ab",
+          "sha256": "52fe6b685ad5b7d7a459cc4623a050ce45ee4ea45d3ffe8b6b4e1ea01a53daaa",
           "size": 8749218,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-linux-amd64"
@@ -1029,7 +1029,7 @@
             {
               "name": "samcommand-linux-arm64",
               "kind": "portable",
-              "sha256": "e3a599c5a6a9a71be0c8621377f64df3c87e70a6c2026feda8f690a821625c81",
+              "sha256": "390ee579aef093aefc153df6841af53bf7a5aca89cc438cd4674fdd14fb24a27",
               "size": 8126626,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-linux-arm64"
@@ -1038,7 +1038,7 @@
             {
               "name": "samcommand-linux-arm",
               "kind": "portable",
-              "sha256": "4106fd8ff8c97c11c057463c01d57505600a7adf247f23647f3fea4d780b551a",
+              "sha256": "f4539232c5d8964aa2c3dd14450339723ba06d17a1906dbd82f42ea412c803ff",
               "size": 8454306,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-linux-arm"
@@ -1183,8 +1183,8 @@
         "win": {
           "name": "phoneide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "9907dff73d4f469e42fa51bc2005e4968ac9f010276ec4ae266eca80dba7e7b7",
-          "size": 51374302,
+          "sha256": "3c46b6d47dfb5ccfd2495f9137d7278648df764abbabf535ee8f7d4b9e6d85d5",
+          "size": 51492781,
           "url": {
             "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.124/phoneide-windows-amd64.exe",
             "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
