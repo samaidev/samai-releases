@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-15T08:18:10+00:00",
+  "updated": "2026-12-15T08:45:00+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -880,8 +880,8 @@
         "win": {
           "name": "oneapi-windows-amd64.exe",
           "kind": "binary",
-          "sha256": "8fb72c73a2138b5ffa09fd8ffd84fb44de62f45eb29d4cc131401c772bc3fc74",
-          "size": 16688128,
+          "sha256": "4b4bf6ed8bce0528fcf55c9be2f9e7832ad64ca755ed12b44f1c3080ac18a32a",
+          "size": 16693760,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-windows-amd64.exe",
             "site": "https://samai.cc/oneapi/downloads/oneapi-windows-amd64.exe"
@@ -1183,10 +1183,10 @@
         "win": {
           "name": "phoneide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "ffc9908cbfd3f3e368c5d070e618e57f09edd1a645c92cf10c4f9f45f132f5a9",
-          "size": 51373134,
+          "sha256": "7fab4c2dd615548d64dcf7f0e93b3364315b29d5e6d29f8e4032f922f1ebe3ec",
+          "size": 51373351,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.122/phoneide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.122/phoneide-windows-amd64.exe",
             "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
           }
         },
@@ -1196,7 +1196,7 @@
           "sha256": "c1fa6f3eb82df422c3e1bf7696320540a5bab6d42751cd90617235640d35fe33",
           "size": 2553,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.122/phoneide-linux-amd64",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.122/phoneide-linux-amd64",
             "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
           },
           "extras": [
@@ -1206,7 +1206,7 @@
               "sha256": "c1fa6f3eb82df422c3e1bf7696320540a5bab6d42751cd90617235640d35fe33",
               "size": 2553,
               "url": {
-                "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.122/phoneide-linux-arm64",
+                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.122/phoneide-linux-arm64",
                 "site": "https://phoneide.samai.cc/downloads/phoneide-linux-arm64"
               }
             }
@@ -1215,10 +1215,10 @@
         "mac": {
           "name": "SamIDE-macos-universal.dmg",
           "kind": "dmg",
-          "sha256": "61f18aa6c3bfa7fb46bd872627de1bd25e336f75636c2da73e107599b531e30c",
-          "size": 58607019,
+          "sha256": "ad8bf852a2478d95a2c8c796c6e9184448aedb84377ffd6a028db5f8d183893d",
+          "size": 58619607,
           "url": {
-            "github": "https://github.com/samaidev/ide_r/releases/download/v1.2.122/SamIDE-macos-universal.dmg",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.122/SamIDE-macos-universal.dmg",
             "site": "https://phoneide.samai.cc/downloads/SamIDE-macos-universal.dmg"
           }
         }
