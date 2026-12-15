@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-15T16:53:03+00:00",
+  "updated": "2026-12-15T23:50:53+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -933,13 +933,13 @@
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 63525376,
+          "size": 63507456,
           "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-windows-amd64.exe",
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61182976,
+              "size": 61165056,
               "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-windows-arm64.exe"
             }
           ]
@@ -947,7 +947,7 @@
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 24803049,
+          "size": 24803034,
           "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.206/zagent-darwin-arm64.app.zip"
         },
         "linux": {
@@ -1178,36 +1178,36 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.124",
+      "latest": "1.2.126",
       "files": {
         "win": {
-          "name": "phoneide-windows-amd64.exe",
+          "name": "samide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "3c46b6d47dfb5ccfd2495f9137d7278648df764abbabf535ee8f7d4b9e6d85d5",
-          "size": 51492781,
+          "sha256": "9a229c73de89e2edf429e053b97fe7f2f6c02d926e68d96013d4e4c3f2ebee3f",
+          "size": 51492893,
           "url": {
-            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.124/phoneide-windows-amd64.exe",
-            "site": "https://phoneide.samai.cc/downloads/phoneide-windows-amd64.exe"
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.126/samide-windows-amd64.exe",
+            "site": "https://samide.samai.cc/downloads/samide-windows-amd64.exe"
           }
         },
         "linux": {
-          "name": "phoneide-linux-amd64",
+          "name": "samide-linux-amd64",
           "kind": "script",
-          "sha256": "e396db86d906726720db152a31d5f988857f9a2972ec0ec18884a44b5d7f1356",
-          "size": 2553,
+          "sha256": "0c8e88c913be71ffd960a5ef53572f73d5a3cbd2a6ba54ba30240780c14c9fdf",
+          "size": 2499,
           "url": {
-            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.124/phoneide-linux-amd64",
-            "site": "https://phoneide.samai.cc/downloads/phoneide-linux-amd64"
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.126/samide-linux-amd64",
+            "site": "https://samide.samai.cc/downloads/samide-linux-amd64"
           },
           "extras": [
             {
-              "name": "phoneide-linux-arm64",
+              "name": "samide-linux-arm64",
               "kind": "script",
-              "sha256": "e396db86d906726720db152a31d5f988857f9a2972ec0ec18884a44b5d7f1356",
-              "size": 2553,
+              "sha256": "0c8e88c913be71ffd960a5ef53572f73d5a3cbd2a6ba54ba30240780c14c9fdf",
+              "size": 2499,
               "url": {
-                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.124/phoneide-linux-arm64",
-                "site": "https://phoneide.samai.cc/downloads/phoneide-linux-arm64"
+                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.126/samide-linux-arm64",
+                "site": "https://samide.samai.cc/downloads/samide-linux-arm64"
               }
             }
           ]
