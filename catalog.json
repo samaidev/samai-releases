@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-15T10:48:37+00:00",
+  "updated": "2026-12-15T11:07:42+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.4.99",
+      "latest": "1.5.0",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.4.99.exe",
+          "name": "PCGuy-setup-1.5.0.exe",
           "kind": "installer",
-          "sha256": "80a36d14a3d76f111d794b7762c1ca6b8d4ddfa3eeb408548cc83fb8f0b90ac4",
-          "size": 22810573,
+          "sha256": "053584d41faebc47902dc9ce14c824659f6f3c3237a8b0178613b6b7eacfa8d7",
+          "size": 22807638,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-setup-1.4.99.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-setup-1.5.0.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.99-windows-amd64.zip",
+              "name": "PCGuy-1.5.0-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "23895dc7fabb01c138e4ebdcbc61ae79200651998096fb8e3405cf55c2b2bae9",
-              "size": 18988375,
+              "sha256": "dcb6b20e03f143430c8569422b009145ec2a1ae898d69b1cc202f6d728618aa7",
+              "size": 18988469,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-1.4.99-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-1.5.0-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.4.99-macos-arm64.dmg",
+          "name": "PCGuy-1.5.0-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "3f5a9caf13ed9f1ace7bf089cb337b4f01181f0b9f43eed2443fad6345564cc9",
-          "size": 10079054,
+          "sha256": "4b75908f08667eb73ed042a957fceaf57f7bd10015f9ce06c75145d885af7bae",
+          "size": 10079058,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-1.4.99-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-1.5.0-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.4.99-macos-amd64.dmg",
+              "name": "PCGuy-1.5.0-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "e3323418def73a9abf8c18a26133ebb9950a56e9362b87a605e21b8cb6c8fc00",
-              "size": 10763687,
+              "sha256": "6a411f559e1a155eb93feeb224e5a104ef0a81360ce19000f96e683c49c39486",
+              "size": 10763686,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-1.4.99-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-1.5.0-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.4.99-macos-arm64.zip",
+              "name": "PCGuy-1.5.0-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "63493852f6acda8bd60188eb23ba6499c3c125371b2fb66f9ad03e16c5f06789",
-              "size": 10089318,
+              "sha256": "a7421211c6f00a11b929a18ff701b3cf023334da702dce9f80417908c5a77944",
+              "size": 10089316,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-1.4.99-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-1.5.0-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.4.99-macos-amd64.zip",
+              "name": "PCGuy-1.5.0-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "8e6c0c7a0abcc040633412a409eb708bbe9f342ba9651d686f00845c26c09582",
-              "size": 10779100,
+              "sha256": "b3b6980bf0c02633d17ef1a732c0d1542018b24e5e5937b711d402fc5ffbae20",
+              "size": 10779098,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-1.4.99-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-1.5.0-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.4.99-linux-amd64",
+          "name": "PCGuy-1.5.0-linux-amd64",
           "kind": "portable",
-          "sha256": "b004475064b0709973ea1e83067c5071cb24fdce38e3c9fc447c5c2ca5c36567",
+          "sha256": "018ef96e24cc57b0e3f5df6ab95422743ff2fd9a6d0e0427af092dfd62eb31f2",
           "size": 23793000,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.4.99/PCGuy-1.4.99-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.0/PCGuy-1.5.0-linux-amd64"
           }
         }
       },
@@ -986,12 +986,12 @@
         "mac",
         "linux"
       ],
-      "latest": "1.9.11",
+      "latest": "1.9.12",
       "files": {
         "win": {
           "name": "samcommand-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "56bba7e1a43ade4542df2383e9f977ba35dd4676bff515f312b826fb5ef7a743",
+          "sha256": "9c5fdd9d17bc4a191a4ce214e82ef07731f59e69d57156471cd10c4d0d464097",
           "size": 9083392,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-windows-amd64.exe"
@@ -1000,7 +1000,7 @@
         "mac": {
           "name": "samcommand-darwin-amd64",
           "kind": "portable",
-          "sha256": "09e9702f51dfac7dd382e53733b527b7ee3f001b2d575a8e4f90295a7310aec0",
+          "sha256": "927da01d776a6d857573c2b98aae3a847b7bb42067e5f01559789b4cd2d81962",
           "size": 8935920,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-amd64"
@@ -1009,7 +1009,7 @@
             {
               "name": "samcommand-darwin-arm64",
               "kind": "portable",
-              "sha256": "6541e0a811347da64167256f5e32813ca0ea76dda194957fadbaff3b60295afa",
+              "sha256": "f19ea189f45c61005168b17f812fb6626f403bc93db7935e1543b21b7ca39eae",
               "size": 8315986,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-arm64"
@@ -1020,7 +1020,7 @@
         "linux": {
           "name": "samcommand-linux-amd64",
           "kind": "portable",
-          "sha256": "5df86380a94a9f7d157559c0efaf8e9c43ba6a7ef64153c78f9c9ff4a091d630",
+          "sha256": "1bc0dfd40bbbf4d096c28de46ffbb6b52bb2f3c52797c72e2465989566fb08ab",
           "size": 8749218,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-linux-amd64"
@@ -1029,7 +1029,7 @@
             {
               "name": "samcommand-linux-arm64",
               "kind": "portable",
-              "sha256": "c4eb90c78ee9d95b031aa696c49f6039bfc4aac7aa0fbb5bd2da0585efc9fc8f",
+              "sha256": "e3a599c5a6a9a71be0c8621377f64df3c87e70a6c2026feda8f690a821625c81",
               "size": 8126626,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-linux-arm64"
@@ -1038,7 +1038,7 @@
             {
               "name": "samcommand-linux-arm",
               "kind": "portable",
-              "sha256": "d2ee1883e93c4de91c215c9af6ab4df5ea24dc3f33d56b2b511166a8757474fd",
+              "sha256": "4106fd8ff8c97c11c057463c01d57505600a7adf247f23647f3fea4d780b551a",
               "size": 8454306,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-linux-arm"
