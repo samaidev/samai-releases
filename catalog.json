@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-16T02:10:26+00:00",
+  "updated": "2026-12-16T04:02:59+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.5.1",
+      "latest": "1.5.2",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.5.1.exe",
+          "name": "PCGuy-setup-1.5.2.exe",
           "kind": "installer",
-          "sha256": "1f781f7f71cdd3ce9dd962e071f7eb4957cd6198dfd1dba9b76333fd12ca7fd4",
-          "size": 22809621,
+          "sha256": "bef0bdeebf348acb27f952568f70763d528ba2d84c285c097a0fdb49d69ff252",
+          "size": 22811386,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-setup-1.5.1.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-setup-1.5.2.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.1-windows-amd64.zip",
+              "name": "PCGuy-1.5.2-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "322e47535ffbfb6a65b2d7d3a077b6a2ff4d8b07cf9d98e5e3a0f8a14e4a947f",
-              "size": 18988447,
+              "sha256": "64525c7e3d4113ceebc8e1101844484b80a38bfa477457503718b4b74318a420",
+              "size": 18988394,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-1.5.1-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-1.5.2-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.5.1-macos-arm64.dmg",
+          "name": "PCGuy-1.5.2-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "dba836b7bb590ffca6c0837f8602169b38efbfcc96ee8ace4c1b5b1f5c1421e6",
+          "sha256": "e2b8e0bf3e15ba1afb5762e49f8f9a2ac2262c790cd6a4d4c1f2c56f444a9903",
           "size": 10081774,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-1.5.1-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-1.5.2-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.1-macos-amd64.dmg",
+              "name": "PCGuy-1.5.2-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "cbc1541f4b2edab0c8acb4a8818922137fd297d136cb184394c9b823fee94e2e",
-              "size": 10765541,
+              "sha256": "8e0291251b5af163bc39f4943e39fd89d1201574e472e9011aa4f13a20c7784a",
+              "size": 10765550,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-1.5.1-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-1.5.2-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.5.1-macos-arm64.zip",
+              "name": "PCGuy-1.5.2-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "90077681a271cd71c9a43ea256c36890f8781845cf7b900287f8c5bdc522ef2a",
-              "size": 10091090,
+              "sha256": "d22231f422ae2492ddd94f3b22b3444dbd50083613b4fb6b5f351580e62681af",
+              "size": 10091094,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-1.5.1-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-1.5.2-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.5.1-macos-amd64.zip",
+              "name": "PCGuy-1.5.2-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "f8b88fec9b38617d48024e7f738d524279464ccd7197bbb32303424ec5eb618e",
-              "size": 10782330,
+              "sha256": "245eb86cb4204473cbbd9941ae05b3e7a12aa47b1abd5b7e71b8d2d732995d19",
+              "size": 10782334,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-1.5.1-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-1.5.2-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.5.1-linux-amd64",
+          "name": "PCGuy-1.5.2-linux-amd64",
           "kind": "portable",
-          "sha256": "7a46bc1a22fffba6051b67782edd5d71834d7fa91f5ad4c26a19eb29f52999fa",
+          "sha256": "0b83085298c791fd3c7d97c8bb15c8d6ca0d1a8a9b3158bf82b3a39f69a2972f",
           "size": 23801192,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.1/PCGuy-1.5.1-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.2/PCGuy-1.5.2-linux-amd64"
           }
         }
       },
@@ -810,25 +810,25 @@
         "linux",
         "mac"
       ],
-      "latest": "1.56.246",
+      "latest": "1.56.247",
       "files": {
         "win": {
           "name": "teambot-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "8fced0841005d25cac142457cf47ad9f1f293c1b48991ceb8888ce11a9ef538d",
-          "size": 57779597,
+          "sha256": "adc4ce2534edc9a65851def05a3e75484cd4be6a63af4f2f614f9324b39ce19c",
+          "size": 57902095,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.246/teambot-windows-amd64.exe",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot-windows-amd64.exe",
             "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "teambot-setup.exe",
               "kind": "installer",
-              "sha256": "73c5ac7766f1632b5790c6774d4f1226e998f5abec868e8d852001054fffa3e4",
-              "size": 88333747,
+              "sha256": "6e18d562081324e6e5a614f0d90871e2bd5bee051a91c4e6de0330c2bcf57153",
+              "size": 88574856,
               "url": {
-                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.246/teambot-setup.exe",
+                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot-setup.exe",
                 "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
               }
             }
@@ -837,20 +837,20 @@
         "linux": {
           "name": "teambot",
           "kind": "script",
-          "sha256": "79a5c7f21ae49b03a226b61b59865ae0597f3f27930adf640ca75bec7ce839b6",
+          "sha256": "49289c57da0803e18bcbe297ce97739b861675705ebe041cc67068b4e563a571",
           "size": 1499,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.246/teambot",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot",
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         },
         "mac": {
           "name": "teambot-macos-universal.tar.gz",
           "kind": "portable",
-          "sha256": "e30480ce84532e96db4badae3e2f78673e87da0bb95c4a326baa8b2b1ae2cd8b",
-          "size": 77819068,
+          "sha256": "20bec5d4c94469c0f1167880cda4c3a303222db53ce5c0643ab69031f9453224",
+          "size": 85225818,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.242/teambot-macos-universal.tar.gz",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot-macos-universal.tar.gz",
             "site": "https://teambot.samai.cc/downloads/teambot-macos-universal.tar.gz"
           }
         }
