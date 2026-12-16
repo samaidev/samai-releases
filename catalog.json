@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-16T04:02:59+00:00",
+  "updated": "2026-12-16T04:15:37+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -810,25 +810,25 @@
         "linux",
         "mac"
       ],
-      "latest": "1.56.247",
+      "latest": "1.56.248",
       "files": {
         "win": {
           "name": "teambot-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "adc4ce2534edc9a65851def05a3e75484cd4be6a63af4f2f614f9324b39ce19c",
-          "size": 57902095,
+          "sha256": "3c232d451d2a78a23aa935de452b62361267953ea29567b5a25d5b58132d9b05",
+          "size": 57902917,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot-windows-amd64.exe",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.248/teambot-windows-amd64.exe",
             "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "teambot-setup.exe",
               "kind": "installer",
-              "sha256": "6e18d562081324e6e5a614f0d90871e2bd5bee051a91c4e6de0330c2bcf57153",
-              "size": 88574856,
+              "sha256": "84167d5af484a67bebab03ed89118cde4d9d71da739886c89ab67891920c3b08",
+              "size": 88572994,
               "url": {
-                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot-setup.exe",
+                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.248/teambot-setup.exe",
                 "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
               }
             }
@@ -837,20 +837,20 @@
         "linux": {
           "name": "teambot",
           "kind": "script",
-          "sha256": "49289c57da0803e18bcbe297ce97739b861675705ebe041cc67068b4e563a571",
+          "sha256": "1ff40d42b399b1b6c5dd5bc4c43394137d40d28f5d99fdd55c247a488589df0c",
           "size": 1499,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.248/teambot",
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         },
         "mac": {
           "name": "teambot-macos-universal.tar.gz",
           "kind": "portable",
-          "sha256": "20bec5d4c94469c0f1167880cda4c3a303222db53ce5c0643ab69031f9453224",
-          "size": 85225818,
+          "sha256": "bc7f8c6838d1c99b04a5ee2fc9192acd61300c8bbd59fc35c403ba6f6ee72405",
+          "size": 85226549,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.247/teambot-macos-universal.tar.gz",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.248/teambot-macos-universal.tar.gz",
             "site": "https://teambot.samai.cc/downloads/teambot-macos-universal.tar.gz"
           }
         }
@@ -880,8 +880,8 @@
         "win": {
           "name": "oneapi-windows-amd64.exe",
           "kind": "binary",
-          "sha256": "4b4bf6ed8bce0528fcf55c9be2f9e7832ad64ca755ed12b44f1c3080ac18a32a",
-          "size": 16693760,
+          "sha256": "f3f3cbd8584361c08075cd6c40d93aab5f2ffd8983de1ab6e896f0910435f203",
+          "size": 16713216,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-windows-amd64.exe",
             "site": "https://samai.cc/oneapi/downloads/oneapi-windows-amd64.exe"
@@ -890,8 +890,8 @@
         "mac": {
           "name": "oneapi-darwin-amd64",
           "kind": "binary",
-          "sha256": "db7b5f4eaa40af2f4c69f004a56fd965db411dd9d583a53cba2e6d2b5359b9e6",
-          "size": 16101208,
+          "sha256": "54b4857331ffd0af7c7e6e7aa594cf8056d8c4411135f3b7a6d414a602600b9f",
+          "size": 17550784,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-darwin-amd64",
             "site": "https://samai.cc/oneapi/downloads/oneapi-darwin-amd64"
@@ -900,8 +900,8 @@
         "linux": {
           "name": "oneapi-linux-amd64",
           "kind": "portable",
-          "sha256": "ef656e02cad218398cd49755533a8de1e13bdf7a57db8745cd15ef6e534f786f",
-          "size": 16203296,
+          "sha256": "4867e7abb3c133905e3a856dcbb0c997b02adf72658e7883821fa3e6408ae393",
+          "size": 16219680,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-linux-amd64",
             "site": "https://samai.cc/oneapi/downloads/oneapi-linux-amd64"
