@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-17T03:03:34+00:00",
+  "updated": "2026-12-17T03:17:17+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -945,13 +945,17 @@
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
           "size": 63548416,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-windows-amd64.exe",
+          "url": {
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-windows-amd64.exe"
+          },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
               "size": 61202432,
-              "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-windows-arm64.exe"
+              "url": {
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-windows-arm64.exe"
+              }
             }
           ]
         },
@@ -959,13 +963,17 @@
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
           "size": 24825834,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-arm64.app.zip",
+          "url": {
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-arm64.app.zip"
+          },
           "extras": [
             {
               "name": "zagent-darwin-amd64.app.zip",
               "kind": "app",
               "size": 25426719,
-              "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-amd64.app.zip"
+              "url": {
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-amd64.app.zip"
+              }
             }
           ]
         },
@@ -973,7 +981,9 @@
           "name": "zagent-linux-amd64",
           "kind": "portable",
           "size": 63168674,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-linux-amd64"
+          "url": {
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-linux-amd64"
+          }
         },
         "android": {
           "name": "zagent-android-arm64-0.32.172.apk",
