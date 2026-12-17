@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-17T03:01:17+00:00",
+  "updated": "2026-12-17T03:01:50+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -948,7 +948,15 @@
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
           "size": 24825834,
-          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-arm64.app.zip"
+          "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-arm64.app.zip",
+          "extras": [
+            {
+              "name": "zagent-darwin-amd64.app.zip",
+              "kind": "app",
+              "size": 25426719,
+              "url": "https://github.com/samaidev/zagent_r/releases/download/v0.32.213/zagent-darwin-amd64.app.zip"
+            }
+          ]
         },
         "linux": {
           "name": "zagent-linux-amd64",
