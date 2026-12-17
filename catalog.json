@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-17T06:36:05+00:00",
+  "updated": "2026-12-17T06:48:14+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -920,6 +920,17 @@
                 "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-windows-amd64.exe"
               }
+            },
+            {
+              "name": "samcdp-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "bf28ff7afb8bc07b6572d8f7f0c62e8d6f6b008b7b24c0783dbc6602cf67ba3c",
+              "size": 23138816,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/samcdp-windows-amd64.exe",
+                "hf": "",
+                "ms": ""
+              }
             }
           ]
         }
@@ -1159,22 +1170,22 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.216",
+      "latest": "0.32.217",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 64024576,
+          "size": 64031744,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.216/zagent-windows-amd64.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.217/zagent-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61550080,
+              "size": 61556736,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.216/zagent-windows-arm64.exe"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.217/zagent-windows-arm64.exe"
               }
             }
           ]
@@ -1182,17 +1193,17 @@
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 24971081,
+          "size": 24973845,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.216/zagent-darwin-arm64.app.zip"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.217/zagent-darwin-arm64.app.zip"
           },
           "extras": [
             {
               "name": "zagent-darwin-amd64.app.zip",
               "kind": "app",
-              "size": 25633749,
+              "size": 25635681,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.216/zagent-darwin-amd64.app.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.217/zagent-darwin-amd64.app.zip"
               }
             }
           ]
@@ -1200,9 +1211,9 @@
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "size": 63643810,
+          "size": 63652002,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.216/zagent-linux-amd64"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.217/zagent-linux-amd64"
           }
         },
         "android": {
