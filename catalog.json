@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-18T14:37:13+00:00",
+  "updated": "2026-12-18T14:42:22+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1265,8 +1265,8 @@
         "win": {
           "name": "oneapi-windows-amd64.exe",
           "kind": "binary",
-          "sha256": "c3d854b54bdc51cdcfaf26644a79889111f8749129a9e251099977bd74d3c3b8",
-          "size": 16746496,
+          "sha256": "c87b1cf314f210db8e0c62c006fffa99dea8e56377cbc9a0601bd6357fdfe896",
+          "size": 16747520,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-windows-amd64.exe",
             "site": "https://samai.cc/oneapi/downloads/oneapi-windows-amd64.exe"
@@ -1275,7 +1275,7 @@
         "mac": {
           "name": "oneapi-darwin-amd64",
           "kind": "binary",
-          "sha256": "637987439e10e38b1539db15f2bef6b72a83adc3bf6cb306ac283eb0ece0b0e5",
+          "sha256": "5f8328d5ac396653c86db580de61907c98914801136faf676cd0500ab9d2c20f",
           "size": 17589744,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-darwin-amd64",
@@ -1285,8 +1285,8 @@
             {
               "name": "oneapi-darwin-arm64",
               "kind": "binary",
-              "sha256": "80761dc4ff7bf217d4c9e88271847d595b7547877e87a8493aaed7a6cf1a0c2d",
-              "size": 16560464,
+              "sha256": "6764fa0ddc28abca2c92b7560720d695ccb5d02c93bf59545fefb8c8e8cfd587",
+              "size": 16576880,
               "url": {
                 "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-darwin-arm64",
                 "site": "https://samai.cc/oneapi/downloads/oneapi-darwin-arm64"
@@ -1297,7 +1297,7 @@
         "linux": {
           "name": "oneapi-linux-amd64",
           "kind": "portable",
-          "sha256": "7fdafc347311f0ac95942d49faa34f838923578baa05c5e06384cb8f8197e3d4",
+          "sha256": "402aa80f585068decdb322417b52eee510c143e18bc67a045524c260d25445fc",
           "size": 16256960,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-linux-amd64",
@@ -1307,7 +1307,7 @@
             {
               "name": "oneapi-linux-arm64",
               "kind": "portable",
-              "sha256": "a362f54e9cdcacccad5de3413e71af338a5ee7a8e816454600e1ccf077a082c2",
+              "sha256": "0400b06f914b9e23e62da0c23d31ac216baa3acd07e744293ee45aab6ba7094f",
               "size": 15270050,
               "url": {
                 "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-linux-arm64",
