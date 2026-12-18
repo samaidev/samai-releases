@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-18T17:31:11+00:00",
+  "updated": "2026-12-18T17:37:37+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.5.25",
+      "latest": "1.5.26",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.5.25.exe",
+          "name": "PCGuy-setup-1.5.26.exe",
           "kind": "installer",
-          "sha256": "0d5d6294e739a1dbb636b231ce7bdd88d572f50f5ec295c507c3b10417742a64",
-          "size": 22858911,
+          "sha256": "da56c67adddce038fa0cc92d74763d30dcd0fd8082a7f72dbb5e5db471f260ad",
+          "size": 22855254,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-setup-1.5.25.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-setup-1.5.26.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.25-windows-amd64.zip",
+              "name": "PCGuy-1.5.26-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "a5bd79b0ca0d3b0ea329727e2fc41fe61e7bda09126a32e8e9cb088b12bce4c8",
-              "size": 19064701,
+              "sha256": "edfbc6fa69df705460b930d34975c740f69ce9a2426d806c3d89040a69059b98",
+              "size": 19065760,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-1.5.25-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-1.5.26-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.5.25-macos-arm64.dmg",
+          "name": "PCGuy-1.5.26-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "52198d092704bd14bbe39c9ff6163ebeb9302a791ba2b2fbeeb49c270bbb7097",
-          "size": 10411658,
+          "sha256": "914bd46c1e7030d28d37131764e78c260a4f6c9cd55d307cce57c682025b5b7d",
+          "size": 10411793,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-1.5.25-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-1.5.26-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.25-macos-amd64.dmg",
+              "name": "PCGuy-1.5.26-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "3d55be2c48bdf2de3298455752c01cce14788fb6f7816228f680b5a7d7df42e5",
-              "size": 11105062,
+              "sha256": "1802865b5054dc373acdff699db445b18038937963913114bee14e598599230e",
+              "size": 11104988,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-1.5.25-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-1.5.26-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.5.25-macos-arm64.zip",
+              "name": "PCGuy-1.5.26-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "45b8df79055c48a3c8daad246c79ad36fc02c8275d9acef4d0c5186f039d0854",
-              "size": 10415689,
+              "sha256": "d2c9b4b53a238c2099166a7d6eb547602ab26730edc2d939047f6770dd7f7200",
+              "size": 10415873,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-1.5.25-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-1.5.26-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.5.25-macos-amd64.zip",
+              "name": "PCGuy-1.5.26-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "f1453aa684cfee74b9372355e5b176241184b8570a8cf136aa89c30c45984894",
-              "size": 11121610,
+              "sha256": "673d3debc7ea7ac4445aac762f869e36e6fb745fd36762b706ff8939994ec86f",
+              "size": 11121506,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-1.5.25-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-1.5.26-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.5.25-linux-amd64",
+          "name": "PCGuy-1.5.26-linux-amd64",
           "kind": "portable",
-          "sha256": "b2b2b322e6a32b29ca6ae81dab320d86a24d88414511bd26725ce03ab280cf7e",
+          "sha256": "0253088bd2cdde6b65566a16aa7935d8d9a825b9b1f6175e0f96af75453986cc",
           "size": 24015336,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.25/PCGuy-1.5.25-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.26/PCGuy-1.5.26-linux-amd64"
           }
         }
       },
@@ -1605,35 +1605,35 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.130",
+      "latest": "1.2.131",
       "files": {
         "win": {
           "name": "samide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "067325b3145fd6acfbc5e65f09c1731d0422a2742671b5a64129d952ec809451",
-          "size": 51498394,
+          "sha256": "ffec59e1d037c708f37adb7797690f11f46e0d17011cccf5cc3059cc60d53217",
+          "size": 51498538,
           "url": {
-            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.130/samide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.131/samide-windows-amd64.exe",
             "site": "https://samide.samai.cc/downloads/samide-windows-amd64.exe"
           }
         },
         "linux": {
           "name": "samide-linux-amd64",
           "kind": "script",
-          "sha256": "fd37181f56b0f73f0388a0aa6715f370a23ee40c3007c485acd1e340e60206e7",
+          "sha256": "9cfa6257bd3c23f464cf133cab4e3c9a9b4cab3e5c1cd32a69a969c26093cb50",
           "size": 2499,
           "url": {
-            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.130/samide-linux-amd64",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.131/samide-linux-amd64",
             "site": "https://samide.samai.cc/downloads/samide-linux-amd64"
           },
           "extras": [
             {
               "name": "samide-linux-arm64",
               "kind": "script",
-              "sha256": "fd37181f56b0f73f0388a0aa6715f370a23ee40c3007c485acd1e340e60206e7",
+              "sha256": "9cfa6257bd3c23f464cf133cab4e3c9a9b4cab3e5c1cd32a69a969c26093cb50",
               "size": 2499,
               "url": {
-                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.130/samide-linux-arm64",
+                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.131/samide-linux-arm64",
                 "site": "https://samide.samai.cc/downloads/samide-linux-arm64"
               }
             }
