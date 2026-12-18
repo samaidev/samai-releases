@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-18T14:42:22+00:00",
+  "updated": "2026-12-18T14:47:32+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1337,22 +1337,22 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.234",
+      "latest": "0.32.235",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 64263168,
+          "size": 64276480,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.234/zagent-windows-amd64.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.235/zagent-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61781504,
+              "size": 61792768,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.234/zagent-windows-arm64.exe"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.235/zagent-windows-arm64.exe"
               }
             }
           ]
@@ -1360,17 +1360,17 @@
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 25033931,
+          "size": 25035715,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.234/zagent-darwin-arm64.app.zip"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.235/zagent-darwin-arm64.app.zip"
           },
           "extras": [
             {
               "name": "zagent-darwin-amd64.app.zip",
               "kind": "app",
-              "size": 25701446,
+              "size": 25705186,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.234/zagent-darwin-amd64.app.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.235/zagent-darwin-amd64.app.zip"
               }
             }
           ]
@@ -1378,9 +1378,9 @@
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "size": 63877282,
+          "size": 63893666,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.234/zagent-linux-amd64"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.235/zagent-linux-amd64"
           }
         },
         "android": {
@@ -1605,35 +1605,35 @@
         "mac",
         "linux"
       ],
-      "latest": "1.2.128",
+      "latest": "1.2.129",
       "files": {
         "win": {
           "name": "samide-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "eb2429545fbd1e173db97bd85301b64f81b09a11dd863f7504b4085825a58780",
-          "size": 51493890,
+          "sha256": "efaf9f478ed96d11229ad2316c92e36cc30b579e158ea1043a859ceb7ef5ad33",
+          "size": 51496634,
           "url": {
-            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.128/samide-windows-amd64.exe",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.129/samide-windows-amd64.exe",
             "site": "https://samide.samai.cc/downloads/samide-windows-amd64.exe"
           }
         },
         "linux": {
           "name": "samide-linux-amd64",
           "kind": "script",
-          "sha256": "d85da909466f60a53a2a949b26ca1d71fba849e95ad4da7edaf1c94e511d28ae",
+          "sha256": "93cb0d411b86c2db710fa8412be7f3cedbb262db9c82d11ae1f71c071ad4679e",
           "size": 2499,
           "url": {
-            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.128/samide-linux-amd64",
+            "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.129/samide-linux-amd64",
             "site": "https://samide.samai.cc/downloads/samide-linux-amd64"
           },
           "extras": [
             {
               "name": "samide-linux-arm64",
               "kind": "script",
-              "sha256": "d85da909466f60a53a2a949b26ca1d71fba849e95ad4da7edaf1c94e511d28ae",
+              "sha256": "93cb0d411b86c2db710fa8412be7f3cedbb262db9c82d11ae1f71c071ad4679e",
               "size": 2499,
               "url": {
-                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.128/samide-linux-arm64",
+                "github": "https://github.com/samaidev/samide_r/releases/download/v1.2.129/samide-linux-arm64",
                 "site": "https://samide.samai.cc/downloads/samide-linux-arm64"
               }
             }
