@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-19T09:27:25+00:00",
+  "updated": "2026-12-19T09:42:22+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1108,7 +1108,7 @@
         "mac",
         "linux"
       ],
-      "latest": "1.8.2",
+      "latest": "1.8.3",
       "files": {
         "win": {
           "name": "SamVNC-1.7.5-windows-amd64-setup.exe",
@@ -1164,6 +1164,28 @@
                 "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.2/samvnc-tray-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.2&FilePath=v1.8.2/samvnc-tray-windows-amd64.exe"
               }
+            },
+            {
+              "name": "SamVNC-1.8.3-windows-amd64-setup.exe",
+              "kind": "installer",
+              "sha256": "56b9cb8b1536aad3801eb258a5d13630b65a25776d79096f81c11e64458aeceb",
+              "size": 12436814,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/SamVNC-1.8.3-windows-amd64-setup.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/SamVNC-1.8.3-windows-amd64-setup.exe",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/SamVNC-1.8.3-windows-amd64-setup.exe"
+              }
+            },
+            {
+              "name": "samvnc-tray-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "6f5829a75adf057aa46692d9a85a41bca8900ebe92db4c49c76341e20a1c46b5",
+              "size": 30364672,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/samvnc-tray-windows-amd64.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/samvnc-tray-windows-amd64.exe",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/samvnc-tray-windows-amd64.exe"
+              }
             }
           ]
         },
@@ -1205,6 +1227,28 @@
                 "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.2/samvnc-tray-darwin-arm64",
                 "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.2/samvnc-tray-darwin-arm64",
                 "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.2&FilePath=v1.8.2/samvnc-tray-darwin-arm64"
+              }
+            },
+            {
+              "name": "samvnc-tray-darwin-amd64",
+              "kind": "portable",
+              "sha256": "c82214c070293aecc10f25cde5307c0b68ab368beab5fc06743f10ebde01860e",
+              "size": 24385808,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/samvnc-tray-darwin-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/samvnc-tray-darwin-amd64",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/samvnc-tray-darwin-amd64"
+              }
+            },
+            {
+              "name": "samvnc-tray-darwin-arm64",
+              "kind": "portable",
+              "sha256": "5135f3090f74049754a8bed9bd1a577a139398ac6bfe19d1d3f1e5759ff3f253",
+              "size": 23329602,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/samvnc-tray-darwin-arm64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/samvnc-tray-darwin-arm64",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/samvnc-tray-darwin-arm64"
               }
             }
           ]
@@ -1269,6 +1313,39 @@
                 "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.2/samvnc-tray-linux-arm64",
                 "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.2/samvnc-tray-linux-arm64",
                 "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.2&FilePath=v1.8.2/samvnc-tray-linux-arm64"
+              }
+            },
+            {
+              "name": "samvnc-tray-linux-amd64",
+              "kind": "portable",
+              "sha256": "ce42cf6d1cd916f20b15e748da90e3de83288592904b1413a580c600eff4a271",
+              "size": 26763448,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/samvnc-tray-linux-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/samvnc-tray-linux-amd64",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/samvnc-tray-linux-amd64"
+              }
+            },
+            {
+              "name": "samvnc-tray-linux-arm",
+              "kind": "portable",
+              "sha256": "9d92abfb96758df4e8b84fc9d00892ad4ba9465a05916f7205ac402464c230e7",
+              "size": 25952440,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/samvnc-tray-linux-arm",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/samvnc-tray-linux-arm",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/samvnc-tray-linux-arm"
+              }
+            },
+            {
+              "name": "samvnc-tray-linux-arm64",
+              "kind": "portable",
+              "sha256": "0c5b8706be6ebe95b2cc223660d06822e2218b9169b62c67aef7662594b7e642",
+              "size": 25362616,
+              "url": {
+                "github": "https://github.com/samaidev/samvnc/releases/download/v1.8.3/samvnc-tray-linux-arm64",
+                "hf": "https://huggingface.co/datasets/mojoz/samvnc-releases/resolve/main/v1.8.3/samvnc-tray-linux-arm64",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samvnc-releases/repo?Revision=v1.8.3&FilePath=v1.8.3/samvnc-tray-linux-arm64"
               }
             }
           ]
