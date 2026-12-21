@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-21T04:41:51+00:00",
+  "updated": "2026-12-21T04:47:31+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.5.37",
+      "latest": "1.5.38",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.5.37.exe",
+          "name": "PCGuy-setup-1.5.38.exe",
           "kind": "installer",
-          "sha256": "b68a9b97964ad9abf501f8599356cd951a9eb7744c22bee37f7f0136133dfd4f",
-          "size": 22876898,
+          "sha256": "133e83f075dc8531d996402bc418939bdaf26d1163b60cec00d1ccbfaa8ec227",
+          "size": 22885675,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-setup-1.5.37.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-setup-1.5.38.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.37-windows-amd64.zip",
+              "name": "PCGuy-1.5.38-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "04a3032a47a398d054eaf62d3bb17f9099960e3cc52622d92a76ea267bfd091b",
-              "size": 19091166,
+              "sha256": "31a65d4af3825d972726d690a6e13b6d59f3267cb831ce8a2ca554ba841a5365",
+              "size": 19091367,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-1.5.37-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-1.5.38-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.5.37-macos-arm64.dmg",
+          "name": "PCGuy-1.5.38-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "a492910e45faa317d268914b96e2e159eee8d2504760ef2a9afc6a9c7569aa29",
-          "size": 10438170,
+          "sha256": "0ba4b7b441479973b8fa20abe356f09afbb4e06fd21470208205f679b61465ec",
+          "size": 10436040,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-1.5.37-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-1.5.38-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.37-macos-amd64.dmg",
+              "name": "PCGuy-1.5.38-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "014baf8035c63e30869182c3d31040ab21dab39a6b52ca03dc50e51c19696cfd",
-              "size": 11139856,
+              "sha256": "394db0aab7e74508febacfc2743a82cbb7e81378cba0c52e66dfa5b472dcb7b2",
+              "size": 11139009,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-1.5.37-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-1.5.38-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.5.37-macos-arm64.zip",
+              "name": "PCGuy-1.5.38-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "2a2a3d49e130cf5425efcbb0de5f203f8be52e10a616d366b7e1f4393325a606",
-              "size": 10438377,
+              "sha256": "86c1cd4e216fff834fd6ebbb960bdc71057722b5211f3a4823e044eaccfe5859",
+              "size": 10439059,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-1.5.37-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-1.5.38-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.5.37-macos-amd64.zip",
+              "name": "PCGuy-1.5.38-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "0991432541bf7c6c841232f4e17a56b959f65849e55ad8af6b873f143b11af19",
-              "size": 11153490,
+              "sha256": "c7048aa5891a75a663a1210bfb987b4e0672b68fd331bbe608e88d3dc5d9c314",
+              "size": 11153707,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-1.5.37-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-1.5.38-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.5.37-linux-amd64",
+          "name": "PCGuy-1.5.38-linux-amd64",
           "kind": "portable",
-          "sha256": "db7938e1c98d9d984e573fe7f43739ffb174df9f5d04acde24a39608dfa8c976",
-          "size": 24093320,
+          "sha256": "e8260941e31ef23a765bee8df4e87e6fcbb839c13aca6e9440d692e473520a5c",
+          "size": 24097416,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.37/PCGuy-1.5.37-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.38/PCGuy-1.5.38-linux-amd64"
           }
         }
       },
@@ -1602,6 +1602,17 @@
                 "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-windows-amd64.exe"
               }
+            },
+            {
+              "name": "samcdp-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "bf28ff7afb8bc07b6572d8f7f0c62e8d6f6b008b7b24c0783dbc6602cf67ba3c",
+              "size": 23138816,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/samcdp-windows-amd64.exe",
+                "hf": "",
+                "ms": ""
+              }
             }
           ]
         }
@@ -1767,25 +1778,25 @@
         "linux",
         "mac"
       ],
-      "latest": "1.56.251",
+      "latest": "1.56.252",
       "files": {
         "win": {
           "name": "teambot-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "d2b36a8783b977f61aafbf560330b63d44d72aab1c6991ae731a5bcad623278f",
-          "size": 57927014,
+          "sha256": "74fceb057cc20712bfa6d7c56bd8b32016b776ec133704d3bd18a55fc5e2bb79",
+          "size": 57928479,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot-windows-amd64.exe",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot-windows-amd64.exe",
             "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "teambot-setup.exe",
               "kind": "installer",
-              "sha256": "7c94aea0ef8966389c744ac1d18d1d4d515eff304f72f41867a11c3e93062230",
-              "size": 88603038,
+              "sha256": "72f1fe49d526a6f9528f0ece3af9241b837f3d6e4667a9f43318f7d9f4db1ac7",
+              "size": 88603783,
               "url": {
-                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot-setup.exe",
+                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot-setup.exe",
                 "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
               }
             }
@@ -1794,20 +1805,20 @@
         "linux": {
           "name": "teambot",
           "kind": "script",
-          "sha256": "c7bbd14212c58ba69b295f3faf8e0e4791b2c147d92d7afbda281581a523472f",
+          "sha256": "668d18548490cff018cf9c414a15c50225a5baa681cf14505000e6f9430f46d0",
           "size": 1499,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot",
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         },
         "mac": {
           "name": "teambot-macos-universal.tar.gz",
           "kind": "portable",
-          "sha256": "ed3a3e04f45513203193204e8308f09506d3972211d25f64e6f4236fe05a4a83",
-          "size": 85523212,
+          "sha256": "73540f299623991e19127d0b12134ad63e872fbcad6c0810645ca3644e8e9ffb",
+          "size": 85523057,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot-macos-universal.tar.gz",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot-macos-universal.tar.gz",
             "site": "https://teambot.samai.cc/downloads/teambot-macos-universal.tar.gz"
           }
         }
@@ -1837,8 +1848,8 @@
         "win": {
           "name": "oneapi-windows-amd64.exe",
           "kind": "binary",
-          "sha256": "e8f0be3abcf0655d6d43da7db3e8855de9808790713dc913fe4b4d2dbcea585e",
-          "size": 16832512,
+          "sha256": "3f155b8cefbcb6b7e7484c766e3319cf06fe468293e86298b9518b6d6d23cc12",
+          "size": 16834560,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-windows-amd64.exe",
             "site": "https://samai.cc/oneapi/downloads/oneapi-windows-amd64.exe"
@@ -1847,8 +1858,8 @@
         "mac": {
           "name": "oneapi-darwin-amd64",
           "kind": "binary",
-          "sha256": "58caf96fd77cd644ee1112512c31d1ed60ec9d0f0d418486317a9baf5dcec390",
-          "size": 17676848,
+          "sha256": "3add5fbd1b5a05803d5c85601346da4efccd23e370ee93d8a3ff61a0d4cfefbb",
+          "size": 17680976,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-darwin-amd64",
             "site": "https://samai.cc/oneapi/downloads/oneapi-darwin-amd64"
@@ -1857,7 +1868,7 @@
             {
               "name": "oneapi-darwin-arm64",
               "kind": "binary",
-              "sha256": "e67836eda10afea698ea442ed2dd33437a82ed4f21be9e7235b3514c5f30cdef",
+              "sha256": "6113761b97751a16493d0a0addc65443fa8725aee2b66cfce019f018f35cbf54",
               "size": 16647088,
               "url": {
                 "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-darwin-arm64",
@@ -1869,7 +1880,7 @@
         "linux": {
           "name": "oneapi-linux-amd64",
           "kind": "portable",
-          "sha256": "c676aba6b84be46b1ada7182e993be25342fffcf084a076a6de4b03cc860eefa",
+          "sha256": "552dc6632ffe0eb8c9c17ac9ab440cfe9c07c01e6439bf711122b2fa5bd70f32",
           "size": 16339008,
           "url": {
             "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-linux-amd64",
@@ -1879,7 +1890,7 @@
             {
               "name": "oneapi-linux-arm64",
               "kind": "portable",
-              "sha256": "d607de792e473c88be7889a03ad1a109476afb643e642d53065862ec00c81c4a",
+              "sha256": "2d8577a62459d6812b62b6282bd4f36d3d68abea82d63f1603f51f9edfb735f6",
               "size": 15335586,
               "url": {
                 "github": "https://github.com/samaidev/oneapi_r/releases/download/v2.1.0/oneapi-linux-arm64",
@@ -1909,22 +1920,22 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.240",
+      "latest": "0.32.242",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 64284672,
+          "size": 64387072,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-windows-amd64.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.242/zagent-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61800448,
+              "size": 61897728,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-windows-arm64.exe"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.242/zagent-windows-arm64.exe"
               }
             }
           ]
@@ -1932,17 +1943,17 @@
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 25037249,
+          "size": 25062215,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-darwin-arm64.app.zip"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.242/zagent-darwin-arm64.app.zip"
           },
           "extras": [
             {
               "name": "zagent-darwin-amd64.app.zip",
               "kind": "app",
-              "size": 25709971,
+              "size": 25736785,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-darwin-amd64.app.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.242/zagent-darwin-amd64.app.zip"
               }
             }
           ]
@@ -1950,9 +1961,9 @@
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "size": 63901858,
+          "size": 64024738,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-linux-amd64"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.242/zagent-linux-amd64"
           }
         },
         "android": {
