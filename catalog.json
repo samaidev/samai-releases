@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-21T04:12:32+00:00",
+  "updated": "2026-12-21T04:36:14+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1712,25 +1712,25 @@
         "linux",
         "mac"
       ],
-      "latest": "1.56.251",
+      "latest": "1.56.252",
       "files": {
         "win": {
           "name": "teambot-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "d2b36a8783b977f61aafbf560330b63d44d72aab1c6991ae731a5bcad623278f",
-          "size": 57927014,
+          "sha256": "74fceb057cc20712bfa6d7c56bd8b32016b776ec133704d3bd18a55fc5e2bb79",
+          "size": 57928479,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot-windows-amd64.exe",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot-windows-amd64.exe",
             "site": "https://teambot.samai.cc/downloads/teambot-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "teambot-setup.exe",
               "kind": "installer",
-              "sha256": "7c94aea0ef8966389c744ac1d18d1d4d515eff304f72f41867a11c3e93062230",
-              "size": 88603038,
+              "sha256": "72f1fe49d526a6f9528f0ece3af9241b837f3d6e4667a9f43318f7d9f4db1ac7",
+              "size": 88603783,
               "url": {
-                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot-setup.exe",
+                "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot-setup.exe",
                 "site": "https://teambot.samai.cc/downloads/teambot-setup.exe"
               }
             }
@@ -1739,20 +1739,20 @@
         "linux": {
           "name": "teambot",
           "kind": "script",
-          "sha256": "c7bbd14212c58ba69b295f3faf8e0e4791b2c147d92d7afbda281581a523472f",
+          "sha256": "668d18548490cff018cf9c414a15c50225a5baa681cf14505000e6f9430f46d0",
           "size": 1499,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot",
             "site": "https://teambot.samai.cc/downloads/teambot"
           }
         },
         "mac": {
           "name": "teambot-macos-universal.tar.gz",
           "kind": "portable",
-          "sha256": "ed3a3e04f45513203193204e8308f09506d3972211d25f64e6f4236fe05a4a83",
-          "size": 85523212,
+          "sha256": "73540f299623991e19127d0b12134ad63e872fbcad6c0810645ca3644e8e9ffb",
+          "size": 85523057,
           "url": {
-            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.251/teambot-macos-universal.tar.gz",
+            "github": "https://github.com/samaidev/teambot_r/releases/download/v1.56.252/teambot-macos-universal.tar.gz",
             "site": "https://teambot.samai.cc/downloads/teambot-macos-universal.tar.gz"
           }
         }
@@ -1854,22 +1854,22 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.240",
+      "latest": "0.32.241",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 64284672,
+          "size": 0,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-windows-amd64.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.241/zagent-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61800448,
+              "size": 0,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-windows-arm64.exe"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.241/zagent-windows-arm64.exe"
               }
             }
           ]
@@ -1877,17 +1877,17 @@
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 25037249,
+          "size": 0,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-darwin-arm64.app.zip"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.241/zagent-darwin-arm64.app.zip"
           },
           "extras": [
             {
               "name": "zagent-darwin-amd64.app.zip",
               "kind": "app",
-              "size": 25709971,
+              "size": 0,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-darwin-amd64.app.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.241/zagent-darwin-amd64.app.zip"
               }
             }
           ]
@@ -1895,9 +1895,9 @@
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "size": 63901858,
+          "size": 0,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.240/zagent-linux-amd64"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.241/zagent-linux-amd64"
           }
         },
         "android": {
