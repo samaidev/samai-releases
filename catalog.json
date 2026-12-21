@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-21T14:48:02+00:00",
+  "updated": "2026-12-21T15:13:24+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1920,22 +1920,22 @@
         "linux",
         "android"
       ],
-      "latest": "0.32.247",
+      "latest": "0.32.248",
       "files": {
         "win": {
           "name": "zagent-windows-amd64.exe",
           "kind": "installer",
-          "size": 64390144,
+          "size": 64605184,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.247/zagent-windows-amd64.exe"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.248/zagent-windows-amd64.exe"
           },
           "extras": [
             {
               "name": "zagent-windows-arm64.exe",
               "kind": "installer",
-              "size": 61900288,
+              "size": 62098432,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.247/zagent-windows-arm64.exe"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.248/zagent-windows-arm64.exe"
               }
             }
           ]
@@ -1943,17 +1943,17 @@
         "mac": {
           "name": "zagent-darwin-arm64.app.zip",
           "kind": "app",
-          "size": 25061813,
+          "size": 25109982,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.247/zagent-darwin-arm64.app.zip"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.248/zagent-darwin-arm64.app.zip"
           },
           "extras": [
             {
               "name": "zagent-darwin-amd64.app.zip",
               "kind": "app",
-              "size": 25735075,
+              "size": 25786568,
               "url": {
-                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.247/zagent-darwin-amd64.app.zip"
+                "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.248/zagent-darwin-amd64.app.zip"
               }
             }
           ]
@@ -1961,9 +1961,9 @@
         "linux": {
           "name": "zagent-linux-amd64",
           "kind": "portable",
-          "size": 64024738,
+          "size": 64221346,
           "url": {
-            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.247/zagent-linux-amd64"
+            "github": "https://github.com/samaidev/zagent_r/releases/download/v0.32.248/zagent-linux-amd64"
           }
         },
         "android": {
