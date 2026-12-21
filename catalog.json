@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-21T07:08:46+00:00",
+  "updated": "2026-12-21T07:16:52+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -50,8 +50,8 @@
         "win": {
           "name": "PCGuy-setup-1.5.45.exe",
           "kind": "installer",
-          "sha256": "d5c1bd643b3f21b713ab18635422e27a2d6372810272abcae1a8d8f6caa3bb24",
-          "size": 22881397,
+          "sha256": "d4b2cde0d475b7e4f2de8d46caff62cf4d56a7116343d0a48fe3120211b2afd6",
+          "size": 22877757,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.45/PCGuy-setup-1.5.45.exe"
           },
@@ -59,8 +59,8 @@
             {
               "name": "PCGuy-1.5.45-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "a2fbbd1d6a478e387df56890bc89d9ab950e2430b68a98904e0acc396d24cd63",
-              "size": 19097202,
+              "sha256": "ab20743e9dd0207e5935c69bcb4aa4b06ed8186fe7fc7551e66ca63fa706abc6",
+              "size": 19097203,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.45/PCGuy-1.5.45-windows-amd64.zip"
               }
@@ -70,8 +70,8 @@
         "mac": {
           "name": "PCGuy-1.5.45-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "1f7fc268f6349e9807f824ee82d40682c7d1c994a7b4922d692276bbc0d854db",
-          "size": 10449578,
+          "sha256": "d572ef582a468c12053293bc5412ba3b068b84d1845098f897c4ca5143aef8ef",
+          "size": 10449577,
           "url": {
             "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.45/PCGuy-1.5.45-macos-arm64.dmg"
           },
@@ -79,7 +79,7 @@
             {
               "name": "PCGuy-1.5.45-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "f96320641a6987c9029b3a4c48c39d77d9e4ec85c3ec854f4aad34783fd74c57",
+              "sha256": "774015321f1e301e955d833a780b905c65d93a05b93742b586feb3b45389d3ef",
               "size": 11156600,
               "url": {
                 "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.45/PCGuy-1.5.45-macos-amd64.dmg"
