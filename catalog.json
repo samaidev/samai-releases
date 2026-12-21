@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-21T03:21:19+00:00",
+  "updated": "2026-12-21T04:00:44+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -135,19 +135,41 @@
         "mac",
         "linux"
       ],
-      "latest": "0.8.46",
+      "latest": "0.8.47",
       "files": {
         "win": {
-          "name": "SamOffice-setup-0.8.46.exe",
+          "name": "SamOffice-setup-0.8.47.exe",
           "kind": "installer",
-          "sha256": "ce69649ac7e51629dd4e7c90772d85ea7faf9753dea6861675710a7735ef7e24",
-          "size": 20293679,
+          "sha256": "85e79da2bee40653f5f7cedec65808f624b35c66dc283e07cdd4511936fb6a40",
+          "size": 20294423,
           "url": {
-            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-setup-0.8.46.exe",
-            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-setup-0.8.46.exe",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-setup-0.8.46.exe"
+            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-setup-0.8.47.exe",
+            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-setup-0.8.47.exe",
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-setup-0.8.47.exe"
           },
           "extras": [
+            {
+              "name": "SamOffice-desktop-windows-x64-0.8.47.zip",
+              "kind": "portable",
+              "sha256": "1cd61cc8ee3cc4393000fe1c3e1a47a43f71e3356932e4ede4b54fbb63133616",
+              "size": 24599244,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-desktop-windows-x64-0.8.47.zip",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-desktop-windows-x64-0.8.47.zip",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-desktop-windows-x64-0.8.47.zip"
+              }
+            },
+            {
+              "name": "SamOffice-setup-0.8.46.exe",
+              "kind": "installer",
+              "sha256": "ce69649ac7e51629dd4e7c90772d85ea7faf9753dea6861675710a7735ef7e24",
+              "size": 20293679,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-setup-0.8.46.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-setup-0.8.46.exe",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-setup-0.8.46.exe"
+              }
+            },
             {
               "name": "SamOffice-desktop-windows-x64-0.8.46.zip",
               "kind": "portable",
@@ -448,16 +470,27 @@
           ]
         },
         "linux": {
-          "name": "SamOffice-linux-x64-0.8.46.tar.gz",
+          "name": "SamOffice-linux-x64-0.8.47.tar.gz",
           "kind": "portable",
-          "sha256": "930e999c69a101c63d107655e4731a86c22a8591a620a1e700e30c69d585fd80",
-          "size": 23007911,
+          "sha256": "fc3ee62f83c6dd7bde87a5fb3b7b5bcfe86e35b0bd79ed821d60e3cdf6d008a7",
+          "size": 23009151,
           "url": {
-            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-linux-x64-0.8.46.tar.gz",
-            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-linux-x64-0.8.46.tar.gz",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-linux-x64-0.8.46.tar.gz"
+            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-linux-x64-0.8.47.tar.gz",
+            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-linux-x64-0.8.47.tar.gz",
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-linux-x64-0.8.47.tar.gz"
           },
           "extras": [
+            {
+              "name": "SamOffice-linux-x64-0.8.46.tar.gz",
+              "kind": "portable",
+              "sha256": "930e999c69a101c63d107655e4731a86c22a8591a620a1e700e30c69d585fd80",
+              "size": 23007911,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-linux-x64-0.8.46.tar.gz",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-linux-x64-0.8.46.tar.gz",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-linux-x64-0.8.46.tar.gz"
+              }
+            },
             {
               "name": "SamOffice-linux-x64-0.8.44.tar.gz",
               "kind": "portable",
@@ -604,16 +637,27 @@
           ]
         },
         "mac": {
-          "name": "SamOffice-macos-arm64-0.8.46.dmg",
+          "name": "SamOffice-macos-arm64-0.8.47.dmg",
           "kind": "portable",
-          "sha256": "f9c6d4ec29917f414be87aab36d8f46caf3dd9cf4d7bfc1a4c0c28ea30234142",
-          "size": 23002511,
+          "sha256": "50c11bbbe2a47d6b7de99f23b144a49d4657ba27bc7dc1d09e964f308bf92e26",
+          "size": 23008410,
           "url": {
-            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-macos-arm64-0.8.46.dmg",
-            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-macos-arm64-0.8.46.dmg",
-            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-macos-arm64-0.8.46.dmg"
+            "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-macos-arm64-0.8.47.dmg",
+            "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-macos-arm64-0.8.47.dmg",
+            "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-macos-arm64-0.8.47.dmg"
           },
           "extras": [
+            {
+              "name": "SamOffice-macos-arm64-0.8.46.dmg",
+              "kind": "portable",
+              "sha256": "f9c6d4ec29917f414be87aab36d8f46caf3dd9cf4d7bfc1a4c0c28ea30234142",
+              "size": 23002511,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-macos-arm64-0.8.46.dmg",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-macos-arm64-0.8.46.dmg",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-macos-arm64-0.8.46.dmg"
+              }
+            },
             {
               "name": "SamOffice-macos-arm64-0.8.44.dmg",
               "kind": "portable",
@@ -1217,6 +1261,39 @@
                 "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.46/SamOffice-macos-x64-0.8.46.zip",
                 "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.46/SamOffice-macos-x64-0.8.46.zip",
                 "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.46/SamOffice-macos-x64-0.8.46.zip"
+              }
+            },
+            {
+              "name": "SamOffice-macos-arm64-0.8.47.zip",
+              "kind": "portable",
+              "sha256": "f8cba64f7460689c759cc23a1571b6043e477da41e7541355a52d473a57a8a65",
+              "size": 22733424,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-macos-arm64-0.8.47.zip",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-macos-arm64-0.8.47.zip",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-macos-arm64-0.8.47.zip"
+              }
+            },
+            {
+              "name": "SamOffice-macos-x64-0.8.47.dmg",
+              "kind": "portable",
+              "sha256": "bc53daa378501507400d32c5ba79b190991e26c35124a012d28de9ad3512f70f",
+              "size": 23865143,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-macos-x64-0.8.47.dmg",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-macos-x64-0.8.47.dmg",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-macos-x64-0.8.47.dmg"
+              }
+            },
+            {
+              "name": "SamOffice-macos-x64-0.8.47.zip",
+              "kind": "portable",
+              "sha256": "96ab4ccc7c29989be4f67e0a9beef6c7a013675254e2c84d8d5f98baa0bf024c",
+              "size": 23601079,
+              "url": {
+                "github": "https://github.com/samaidev/samoffice/releases/download/v0.8.47/SamOffice-macos-x64-0.8.47.zip",
+                "hf": "https://huggingface.co/datasets/mojoz/samoffice-releases/resolve/main/v0.8.47/SamOffice-macos-x64-0.8.47.zip",
+                "ms": "https://modelscope.cn/api/v1/models/luoyunlan168/samoffice-releases/repo?Revision=master&FilePath=v0.8.47/SamOffice-macos-x64-0.8.47.zip"
               }
             }
           ]
