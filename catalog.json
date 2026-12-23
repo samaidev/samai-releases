@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-23T06:37:16+00:00",
+  "updated": "2026-12-23T06:40:42+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -45,73 +45,73 @@
         "mac",
         "linux"
       ],
-      "latest": "1.5.52",
+      "latest": "1.5.53",
       "files": {
         "win": {
-          "name": "PCGuy-setup-1.5.52.exe",
+          "name": "PCGuy-setup-1.5.53.exe",
           "kind": "installer",
-          "sha256": "bb56b41a102a0f589f2dd497f1451fca393a6bfcc683bb606836a986382ed03f",
-          "size": 23289096,
+          "sha256": "976a32ab86abd33293e01fe43b54ea45707d19f20f7e2a7edf1bd1a6d3b7497b",
+          "size": 23297929,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-setup-1.5.52.exe"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-setup-1.5.53.exe"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.52-windows-amd64.zip",
+              "name": "PCGuy-1.5.53-windows-amd64.zip",
               "kind": "portable",
-              "sha256": "de0b8ec0e7e4111a4b7dbb957918d309245de1ea8c44e3bab4cbc5e8219a6185",
-              "size": 19433650,
+              "sha256": "363748d1b8ace5f2ec353217bf7f8523fe631b9c0879590e3a741647837fe417",
+              "size": 19443388,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-1.5.52-windows-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-1.5.53-windows-amd64.zip"
               }
             }
           ]
         },
         "mac": {
-          "name": "PCGuy-1.5.52-macos-arm64.dmg",
+          "name": "PCGuy-1.5.53-macos-arm64.dmg",
           "kind": "dmg",
-          "sha256": "212a049051187c0b90e9de6fedc1fce5b2a98b982a47556b8a51a596bf03f983",
-          "size": 10780985,
+          "sha256": "c09a4f878cf6339bbcd961bdf78df4f8941f429e3f4b6bf46bc19bd786afb346",
+          "size": 10787781,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-1.5.52-macos-arm64.dmg"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-1.5.53-macos-arm64.dmg"
           },
           "extras": [
             {
-              "name": "PCGuy-1.5.52-macos-amd64.dmg",
+              "name": "PCGuy-1.5.53-macos-amd64.dmg",
               "kind": "dmg",
-              "sha256": "d3ec47a435f8e382599a18be53a27463f59b3a91fd1cf2b557255bf11d3f3147",
-              "size": 11490411,
+              "sha256": "86dd90775b34b233e86e5ef485957c9b1837aad7afe0803ad0504185c3bbac3a",
+              "size": 11503432,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-1.5.52-macos-amd64.dmg"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-1.5.53-macos-amd64.dmg"
               }
             },
             {
-              "name": "PCGuy-1.5.52-macos-arm64.zip",
+              "name": "PCGuy-1.5.53-macos-arm64.zip",
               "kind": "portable",
-              "sha256": "de0c51a5c7223831e74a68406e00ed2da78d51f77616462661daf385d6ef70e3",
-              "size": 10785728,
+              "sha256": "fd1f72ff0f369fb6247950359ba9f9ede21948f71054fb405ef5428f22764c01",
+              "size": 10789401,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-1.5.52-macos-arm64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-1.5.53-macos-arm64.zip"
               }
             },
             {
-              "name": "PCGuy-1.5.52-macos-amd64.zip",
+              "name": "PCGuy-1.5.53-macos-amd64.zip",
               "kind": "portable",
-              "sha256": "772f84c124cd2bc105b5356a3d58dfc9fc6e84a3b4d62c82b843e33ba4998f39",
-              "size": 11504374,
+              "sha256": "1698b4c561fd52e0ba7515d1fcaca02382c4b540b10b2966d867adba97aa944a",
+              "size": 11512122,
               "url": {
-                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-1.5.52-macos-amd64.zip"
+                "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-1.5.53-macos-amd64.zip"
               }
             }
           ]
         },
         "linux": {
-          "name": "PCGuy-1.5.52-linux-amd64",
+          "name": "PCGuy-1.5.53-linux-amd64",
           "kind": "portable",
-          "sha256": "89dff8243384f1d79b85721b8a94de6fcca81d832fd74a2203693bf8ce089146",
-          "size": 25096840,
+          "sha256": "dd92383323e8baaeffce2097a8efee50cd2e3555188818845f69d111bff7aaba",
+          "size": 25113224,
           "url": {
-            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.52/PCGuy-1.5.52-linux-amd64"
+            "github": "https://github.com/samaidev/pcguy_r/releases/download/v1.5.53/PCGuy-1.5.53-linux-amd64"
           }
         }
       },
