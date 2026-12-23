@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-23T02:04:42+00:00",
+  "updated": "2026-12-23T02:15:04+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1756,6 +1756,17 @@
                 "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-windows-amd64.exe",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-windows-amd64.exe"
               }
+            },
+            {
+              "name": "samcdp-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "bf28ff7afb8bc07b6572d8f7f0c62e8d6f6b008b7b24c0783dbc6602cf67ba3c",
+              "size": 23138816,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/samcdp-windows-amd64.exe",
+                "hf": "",
+                "ms": ""
+              }
             }
           ]
         }
@@ -2139,13 +2150,13 @@
         "mac",
         "linux"
       ],
-      "latest": "1.9.13",
+      "latest": "1.9.14",
       "files": {
         "win": {
           "name": "samcommand-windows-amd64.exe",
           "kind": "portable",
-          "sha256": "ca79a3b018182bc274774e9843820157823fd26a0ffae65ab483a442f612487f",
-          "size": 9083392,
+          "sha256": "840f1dd362dda9bdfecc004a0bfcff0e5d3ea5eb5dc2a3cd1193c081221dac7d",
+          "size": 9097216,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-windows-amd64.exe"
           }
@@ -2153,8 +2164,8 @@
         "mac": {
           "name": "samcommand-darwin-amd64",
           "kind": "portable",
-          "sha256": "1129a17a8485316976f59ba8e3872928a873ae567cff5a378fd1de51ddae56f4",
-          "size": 8935936,
+          "sha256": "87dea9147bf516d43ee652b21ad066b1c5e572107301ca234dc6ca6ad1f7f757",
+          "size": 8948208,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-amd64"
           },
@@ -2162,8 +2173,8 @@
             {
               "name": "samcommand-darwin-arm64",
               "kind": "portable",
-              "sha256": "da930ac93a8031c0ff9a69985f5e1a315f9a355afa23f25f430e4b8637a989c3",
-              "size": 8315986,
+              "sha256": "d9c9eec2268e3b062975068e03b995ef3b10cef73f0f3399959839ff0ea2d366",
+              "size": 8332498,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-darwin-arm64"
               }
@@ -2173,8 +2184,8 @@
         "linux": {
           "name": "samcommand-linux-amd64",
           "kind": "portable",
-          "sha256": "52fe6b685ad5b7d7a459cc4623a050ce45ee4ea45d3ffe8b6b4e1ea01a53daaa",
-          "size": 8749218,
+          "sha256": "719d0457f0be7d4fbbabcac1f2a3e9e5484b85c6160d09e75f1325595ca6b0ce",
+          "size": 8761506,
           "url": {
             "site": "https://samai.cc/samcommand/downloads/samcommand-linux-amd64"
           },
@@ -2182,7 +2193,7 @@
             {
               "name": "samcommand-linux-arm64",
               "kind": "portable",
-              "sha256": "390ee579aef093aefc153df6841af53bf7a5aca89cc438cd4674fdd14fb24a27",
+              "sha256": "0753d216c2f507f5349a1796ccf9b05dd441e2607c26579fadf7669882dbda2b",
               "size": 8126626,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-linux-arm64"
@@ -2191,7 +2202,7 @@
             {
               "name": "samcommand-linux-arm",
               "kind": "portable",
-              "sha256": "f4539232c5d8964aa2c3dd14450339723ba06d17a1906dbd82f42ea412c803ff",
+              "sha256": "dbd1221b943b1d81cea40b0fc8fa02e56c43421fe76544db599e58ff10a1e41b",
               "size": 8454306,
               "url": {
                 "site": "https://samai.cc/samcommand/downloads/samcommand-linux-arm"
