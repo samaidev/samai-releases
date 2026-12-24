@@ -1,6 +1,6 @@
 {
   "schema": "samai.catalog/1.0",
-  "updated": "2026-12-24T02:09:17+00:00",
+  "updated": "2026-12-24T04:18:38+00:00",
   "channels": {
     "ms": {
       "endpoint": "https://modelscope.cn",
@@ -1687,7 +1687,7 @@
         "linux",
         "android"
       ],
-      "latest": "1.4.19",
+      "latest": "1.4.20",
       "files": {
         "android": {
           "name": "samcdp-android.apk",
@@ -1698,7 +1698,20 @@
             "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-android.apk",
             "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-android.apk",
             "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-android.apk"
-          }
+          },
+          "extras": [
+            {
+              "name": "samcdp-android.apk",
+              "kind": "portable",
+              "sha256": "b7dd08a6150711c25b53a1328a3c294346f72785577d71dedfc6ccec9b5d434d",
+              "size": 10602903,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.20/samcdp-android.apk",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.20/samcdp-android.apk",
+                "ms": ""
+              }
+            }
+          ]
         },
         "mac": {
           "name": "samcdp-darwin-amd64",
@@ -1721,6 +1734,28 @@
                 "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-darwin-arm64",
                 "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-darwin-arm64"
               }
+            },
+            {
+              "name": "samcdp-darwin-amd64",
+              "kind": "portable",
+              "sha256": "072b20e51ed0312fcb03e98ff73dae49ee556c30863a9d266213402197dc27d0",
+              "size": 17222832,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.20/samcdp-darwin-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.20/samcdp-darwin-amd64",
+                "ms": ""
+              }
+            },
+            {
+              "name": "samcdp-darwin-arm64",
+              "kind": "portable",
+              "sha256": "f389bf169d1532541f2efecb0da028baff92e0536632b705c5835359cc8197ba",
+              "size": 16358770,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.20/samcdp-darwin-arm64",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.20/samcdp-darwin-arm64",
+                "ms": ""
+              }
             }
           ]
         },
@@ -1733,7 +1768,20 @@
             "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.11/samcdp-linux-amd64",
             "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.11/samcdp-linux-amd64",
             "ms": "https://modelscope.cn/api/v1/models/zhuqingshui168/samcdp-releases/repo?Revision=master&FilePath=v1.4.11/samcdp-linux-amd64"
-          }
+          },
+          "extras": [
+            {
+              "name": "samcdp-linux-amd64",
+              "kind": "portable",
+              "sha256": "92c5392bce27186e3324ecc90a1ce8f718d1b74919832d07fec56fc9820a211e",
+              "size": 18800792,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.20/samcdp-linux-amd64",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.20/samcdp-linux-amd64",
+                "ms": ""
+              }
+            }
+          ]
         },
         "win": {
           "name": "SamCDP-1.4.19-windows-amd64-setup.exe",
@@ -1765,6 +1813,28 @@
               "url": {
                 "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.19/samcdp-windows-amd64.exe",
                 "hf": "",
+                "ms": ""
+              }
+            },
+            {
+              "name": "SamCDP-1.4.20-windows-amd64-setup.exe",
+              "kind": "installer",
+              "sha256": "1426edb5aba75a3306b6fb89c027cf670a9627d47515de54d5a75d481f275ad2",
+              "size": 10747560,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.20/SamCDP-1.4.20-windows-amd64-setup.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.20/SamCDP-1.4.20-windows-amd64-setup.exe",
+                "ms": ""
+              }
+            },
+            {
+              "name": "samcdp-windows-amd64.exe",
+              "kind": "portable",
+              "sha256": "0d114aed56dbcf69d99edd1f781f54db7d4a2f023c83d720b06b3e34c0c48c69",
+              "size": 23139840,
+              "url": {
+                "github": "https://github.com/samaidev/samcdp/releases/download/v1.4.20/samcdp-windows-amd64.exe",
+                "hf": "https://huggingface.co/datasets/mojoz/samcdp-releases/resolve/main/v1.4.20/samcdp-windows-amd64.exe",
                 "ms": ""
               }
             }
